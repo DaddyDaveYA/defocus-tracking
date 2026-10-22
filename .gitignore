@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# raw sweeps are ~900 MB of TIFFs; they live outside the repo (see data/raw/README.md)
+data/raw/*
+!data/raw/README.md
+*.zip
+*.tif
+*.tiff
+
+# trained weights
+models/*
+!models/.gitkeep

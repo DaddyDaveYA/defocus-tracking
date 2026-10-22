@@ -1,0 +1,22 @@
+device cuda, 328 crops, cfg Config(pool=2, crop=128, shift=4, epochs=120, batch=32, lr=0.002, wd=0.0001, contrast=(0.5, 1.5), brightness=0.08, noise=0.04, tta=True, amp=False)
+[loso] held S1A       MAE    9.8  RMSE   11.7  (66s)
+[loso] held S1B       MAE   14.6  RMSE   21.2  (154s)
+[loso] held S2        MAE   15.1  RMSE   21.4  (221s)
+[loso] held S3        MAE   17.1  RMSE   22.6  (287s)
+[loso] held S4        MAE   59.1  RMSE  100.6  (353s)
+[loso] held S5        MAE  152.7  RMSE  199.2  (414s)
+[loso] held S6        MAE  109.3  RMSE  161.5  (506s)
+[loso] held S7A       MAE    6.2  RMSE    7.6  (1306s)
+[loso] held S7B       MAE   21.1  RMSE   29.1  (1375s)
+[loso] CNN ensemble  MAE 49.9  RMSE 101.1  signflip 0.27  per-seed MAE [50.9 50.6 49.4]
+[losesso] held Sphere7   MAE   72.1  RMSE   88.6  (51s)
+[losesso] held Sphere_1  MAE   13.1  RMSE   18.6  (109s)
+[losesso] held Sphere_2  MAE   13.3  RMSE   19.5  (173s)
+[losesso] held Sphere_3  MAE   18.1  RMSE   25.1  (240s)
+[losesso] held Sphere_4  MAE   62.2  RMSE  100.5  (306s)
+[losesso] held Sphere_5  MAE  152.3  RMSE  196.6  (367s)
+[losesso] held Sphere_6  MAE  110.1  RMSE  162.8  (432s)
+[losesso] CNN ensemble  MAE 68.5  RMSE 111.4  signflip 0.36  per-seed MAE [70.5 74.7 62.3]
+[contrast] held high      MAE   94.3  RMSE  135.2  (27s)
+[contrast] held low       MAE  118.6  RMSE  163.6  (75s)
+[contrast] CNN ensemble  MAE 102.8  RMSE 145.8  signflip 0.50  per-seed MAE [105.5  98.8 105.8]

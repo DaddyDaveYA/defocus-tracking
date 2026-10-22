@@ -1,0 +1,78 @@
+
+=== baseline (rf__raw) [loso] ===
+mean |err| by contrast x zone x side:
+                        mean        count     
+side                  minus   plus minus plus
+contrast zone                                
+high     near(<=30)    27.5   32.8    20   20
+         mid(30-100)   42.4   41.9    38   36
+         far(>100)     63.6   34.9    52   47
+low      near(<=30)    39.1   20.2    14   14
+         mid(30-100)   72.1   68.8    21   21
+         far(>100)    133.6  254.8    26   19
+sign-flip rate (|z|>30):
+ contrast  side 
+high      minus    0.22
+          plus     0.19
+low       minus    0.51
+          plus     0.72
+signed bias per sphere:
+ sphere
+S1A     -8.3
+S1B    -39.3
+S2      96.6
+S3     -12.2
+S4     -77.4
+S5     -46.5
+S6     101.0
+S7A     -4.5
+S7B     48.2
+
+=== CNN [loso] ===
+mean |err| by contrast x zone x side:
+                        mean        count     
+side                  minus   plus minus plus
+contrast zone                                
+high     near(<=30)    13.2   11.4    20   20
+         mid(30-100)   16.8   15.0    38   36
+         far(>100)     10.3   16.0    52   47
+low      near(<=30)    21.1   14.9    14   14
+         mid(30-100)   76.4   59.7    21   21
+         far(>100)    242.2  198.6    26   19
+sign-flip rate (|z|>30):
+ contrast  side 
+high      minus    0.04
+          plus     0.04
+low       minus    0.85
+          plus     0.60
+signed bias per sphere:
+ sphere
+S1A     7.8
+S1B   -14.5
+S2    -10.5
+S3     15.6
+S4     42.8
+S5    -31.1
+S6     95.4
+S7A    -1.1
+S7B     0.3
+
+|z| target (LOSO):
+  ridge__raw   MAE   7.7  RMSE  10.5  high 5.9  low 11.2
+  rf__raw      MAE   9.6  RMSE  12.4  high 9.7  low 9.3
+  hgb__raw     MAE   7.6  RMSE  10.8  high 6.4  low 9.8
+  ridge__norm  MAE  11.4  RMSE  13.6  high 11.7  low 11.0
+  rf__norm     MAE  10.1  RMSE  13.8  high 8.3  low 13.4
+  hgb__norm    MAE   9.8  RMSE  13.1  high 7.4  low 14.2
+  CNN          MAE   7.2  RMSE   9.6  high 6.2  low 9.0
+
+learning curve (MAE on held-out sphere vs # training spheres):
+    mean  median   std
+k                    
+2  80.6    82.5  28.7
+3  79.4    75.5  31.4
+4  70.9    68.3  30.4
+5  72.0    65.6  36.5
+6  64.3    56.3  35.6
+7  66.0    57.5  38.2
+8  64.3    55.1  39.2

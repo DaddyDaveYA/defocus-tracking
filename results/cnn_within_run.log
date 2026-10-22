@@ -1,0 +1,11 @@
+device cuda, 328 crops, cfg Config(pool=2, crop=128, shift=4, epochs=120, batch=32, lr=0.002, wd=0.0001, contrast=(0.5, 1.5), brightness=0.08, noise=0.04, tta=True, amp=False)
+[within] held S1A       MAE    9.1  RMSE   15.0  (49s)
+[within] held S1B       MAE   10.5  RMSE   15.4  (97s)
+[within] held S2        MAE    8.3  RMSE   13.5  (140s)
+[within] held S3        MAE   15.9  RMSE   24.6  (185s)
+[within] held S4        MAE  147.6  RMSE  165.5  (206s)
+[within] held S5        MAE   85.7  RMSE  134.0  (221s)
+[within] held S6        MAE   35.8  RMSE   49.1  (241s)
+[within] held S7A       MAE   16.0  RMSE   20.6  (282s)
+[within] held S7B       MAE   20.1  RMSE   26.9  (322s)
+[within] CNN ensemble  MAE 38.8  RMSE 74.8  signflip 0.16  per-seed MAE [43.9 39.9 34.4]
