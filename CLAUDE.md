@@ -14,7 +14,8 @@ Developing on ~100 µm spheres first, then scaling down to smaller bots.
 - `tools/` — dataset building: `qc.py` (detect spheres, focus curves), `build_dataset.py` (crops + labels), `crop_spheres.py` (single sweep).
 - `defocus/` — library: `data.py` (loading, contrast groups), `splits.py`, `features.py` (radial profile + sharpness), `evaluate.py` (metrics + plots), `cnn.py`.
 - `experiments/` — runnable entry points; each writes to `results/<name>/`.
-- `models/` — saved weights (gitignored). `notebooks/` — scratch exploration.
+- `predict.py` — run the saved models on raw TIFFs/crops (same preprocessing as build_dataset.py).
+- `models/` — saved weights from `experiments.train_final` (gitignored; retrain in ~3 min). `notebooks/` — scratch exploration.
 
 ## Running
 Use the project venv: `.venv/Scripts/python` (Windows). Run experiments as modules from the repo root:
