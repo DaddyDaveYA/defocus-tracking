@@ -22,6 +22,8 @@ Use the project venv: `.venv/Scripts/python` (Windows). Run experiments as modul
 .venv/Scripts/python -m experiments.baseline
 .venv/Scripts/python -u -m experiments.cnn --seeds 3
 .venv/Scripts/python -m experiments.analyze
+.venv/Scripts/python -m experiments.train_final     # all-sphere models for predict.py
+.venv/Scripts/python predict.py <tiffs or folder> [--annotate DIR] [--out CSV]
 ```
 
 ## Data facts that matter
