@@ -1,0 +1,17 @@
+algorithm,group,level,n,accuracy,precision_plus,recall_plus,precision_minus,recall_minus,f1_plus,f1_minus,TP,FN,FP,TN
+CNN signed model 1,"CNN, new (17 spheres)",sphere,85,0.976,0.976,0.976,0.977,0.977,0.976,0.977,41,1,1,42
+CNN signed model 1,"CNN, new (17 spheres)",frame,10,1.0,1.0,1.0,1.0,1.0,1.0,1.0,5,0,0,5
+CNN signed model 2,"CNN, new (17 spheres)",sphere,85,0.976,0.976,0.976,0.977,0.977,0.976,0.977,41,1,1,42
+CNN signed model 2,"CNN, new (17 spheres)",frame,10,1.0,1.0,1.0,1.0,1.0,1.0,1.0,5,0,0,5
+CNN signed model 3,"CNN, new (17 spheres)",sphere,85,0.976,0.976,0.976,0.977,0.977,0.976,0.977,41,1,1,42
+CNN signed model 3,"CNN, new (17 spheres)",frame,10,1.0,1.0,1.0,1.0,1.0,1.0,1.0,5,0,0,5
+CNN signed (3-model avg),"CNN, new (17 spheres)",sphere,85,0.988,0.977,1.0,1.0,0.977,0.988,0.988,42,0,1,42
+CNN signed (3-model avg),"CNN, new (17 spheres)",frame,10,1.0,1.0,1.0,1.0,1.0,1.0,1.0,5,0,0,5
+Old CNN signed (3-model avg),"CNN, old (9 spheres)",sphere,85,0.918,0.889,0.952,0.95,0.884,0.92,0.916,40,2,5,38
+Old CNN signed (3-model avg),"CNN, old (9 spheres)",frame,10,1.0,1.0,1.0,1.0,1.0,1.0,1.0,5,0,0,5
+Ridge signed,Baseline (hand-crafted features),sphere,85,0.612,0.765,0.31,0.574,0.907,0.441,0.703,13,29,4,39
+Ridge signed,Baseline (hand-crafted features),frame,10,0.5,,0.0,0.5,1.0,,0.667,0,5,0,5
+Random forest signed,Baseline (hand-crafted features),sphere,85,0.647,0.688,0.524,0.623,0.767,0.595,0.688,22,20,10,33
+Random forest signed,Baseline (hand-crafted features),frame,10,0.8,1.0,0.6,0.714,1.0,0.75,0.833,3,2,0,5
+Gradient boosting signed,Baseline (hand-crafted features),sphere,85,0.706,0.73,0.643,0.688,0.767,0.684,0.725,27,15,10,33
+Gradient boosting signed,Baseline (hand-crafted features),frame,10,0.9,0.833,1.0,1.0,0.8,0.909,0.889,5,0,1,4

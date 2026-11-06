@@ -12,3 +12,4 @@ opencv-python==5.0.0.93
 matplotlib==3.11.2
 tifffile==2026.10.15
 jupyter
+reportlab==5.1.0

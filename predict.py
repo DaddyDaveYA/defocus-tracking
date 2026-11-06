@@ -32,6 +32,7 @@ from defocus import cnn, features  # noqa: E402
 
 SIZE, H = 384, 192
 LOW_CONTRAST_DEPTH = 0.55   # training spheres: low-contrast 0.41-0.46, high-contrast 0.65-0.88
+MERGED_AREA = 1.6           # blob this many times the frame's typical area = touching spheres
 
 
 def load_models(device):
@@ -59,21 +60,31 @@ def find_spheres(F, min_area):
         if len(ys) < min_area:
             continue
         w, h = np.ptp(xs) + 1, np.ptp(ys) + 1
-        out.append(dict(cx=xs.mean(), cy=ys.mean(), fill=len(ys) / (np.pi * w * h / 4)))
+        out.append(dict(cx=xs.mean(), cy=ys.mean(), area=len(ys), fill=len(ys) / (np.pi * w * h / 4)))
+    if out:     # two touching spheres form one blob (fill can't tell: two circles nearly fill a 2:1 box)
+        typical = np.median([s["area"] for s in out])
+        for s in out:
+            s["merged"] = s["area"] > MERGED_AREA * typical
     return out
 
 
-def recenter_and_crop(F, cx, cy):
-    """Same iterative darkness-weighted centroid as tools/build_dataset.py."""
+def recenter_and_crop(F, cx, cy, others=()):
+    """Same iterative darkness-weighted centroid as tools/build_dataset.py, ignoring
+    pixels closer to another detected blob than to this one."""
     fz = cv2.GaussianBlur(F, (0, 0), 3)
     Hf, Wf = F.shape
+    x_ref, y_ref = cx, cy
     for _ in range(3):
         x0, x1 = int(max(cx - 200, 0)), int(min(cx + 200, Wf))
         y0, y1 = int(max(cy - 200, 0)), int(min(cy + 200, Hf))
         w = np.clip(0.92 - fz[y0:y1, x0:x1], 0, None)
+        yy, xx = np.mgrid[y0:y1, x0:x1]
+        d_own = np.hypot(xx - x_ref, yy - y_ref)
+        for ox, oy in others:
+            if (ox, oy) != (x_ref, y_ref):
+                w[np.hypot(xx - ox, yy - oy) < d_own] = 0
         if w.sum() == 0:
             break
-        yy, xx = np.mgrid[y0:y1, x0:x1]
         cx, cy = (w * xx).sum() / w.sum(), (w * yy).sum() / w.sum()
     X, Y = int(round(cx)), int(round(cy))
     if X - H < 0 or Y - H < 0 or X + H > Wf or Y + H > Hf:
@@ -111,8 +122,12 @@ def collect(paths, min_area):
         if not found:
             print(f"{f.name}: no spheres found")
         seen = []
+        centers = [(s["cx"], s["cy"]) for s in found]
         for s in sorted(found, key=lambda s: (s["cy"], s["cx"])):
-            crop, cx, cy = recenter_and_crop(F, s["cx"], s["cy"])
+            if s["merged"]:
+                print(f"{f.name}: touching spheres at ({s['cx']:.0f},{s['cy']:.0f}) detected as one blob, skipped")
+                continue
+            crop, cx, cy = recenter_and_crop(F, s["cx"], s["cy"], centers)
             # two nearby blobs (e.g. a defocused halo split in two) can re-center onto the same sphere
             if any(np.hypot(cx - x, cy - y) < 50 for x, y in seen):
                 continue
@@ -175,6 +190,11 @@ def main():
     cols = ["file", "sphere", "cx", "cy", "z_stage", "z_signed", "z_signed_sd", "z_abs", "darkness", "note"]
     print(df[cols].to_string(index=False))
     print("\nz values are relative to best focus. z_stage (from the filename) is NOT focus-corrected.")
+    multi = df.groupby("path").filter(lambda g: len(g) > 1)
+    if len(multi):
+        print("\nPer-frame median (spheres on the same surface should share about the same z):")
+        print(multi.groupby("file", sort=False).agg(spheres=("z_abs", "size"), z_signed=("z_signed", "median"),
+                                                    z_abs=("z_abs", "median"), z_abs_sd=("z_abs", "std")).round(1).to_string())
     if args.out:
         df.to_csv(args.out, index=False)
         print(f"wrote {args.out}")

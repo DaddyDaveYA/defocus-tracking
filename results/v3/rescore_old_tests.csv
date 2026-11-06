@@ -1,0 +1,5 @@
+models,test,signed_MAE,sign_right,seed_sign_right,abs_MAE,abs_slope,abs_r,abs_calibrated
+"old (v1, 9 spheres)",test 1,24.374,7/8,"[8, 7, 6]",19.391,0.736,0.99,8.343
+"old (v1, 9 spheres)",test 2,128.339,2/9,"[2, 3, 1]",17.622,0.855,0.996,5.172
+"new (v3, 17 spheres)",test 1,12.731,8/8,"[8, 8, 8]",15.352,0.746,0.995,5.052
+"new (v3, 17 spheres)",test 2,107.43,3/9,"[2, 3, 4]",18.839,0.793,0.994,5.683

@@ -1,4 +1,5 @@
 """Load the processed crops + labels."""
+import os
 from pathlib import Path
 
 import cv2
@@ -6,12 +7,14 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA_DIR = ROOT / "data" / "processed" / "v1"
+# v3 = v1 + the 2026-11-06 session (Sphere_8, 8 spheres). Set DEFOCUS_DATA=v1 or v2 to reproduce older runs.
+DATA_DIR = ROOT / "data" / "processed" / os.environ.get("DEFOCUS_DATA", "v3")
 
-# Illumination regime per session (see data/processed/v1/README.md).
+# Illumination regime per session (see data/processed/v3/README.md).
 # Sphere_4/5/6 were shot with a different lamp/condenser setting -> gray, low contrast.
 CONTRAST = {"Sphere_1": "high", "Sphere_2": "high", "Sphere_3": "high", "Sphere7": "high",
-            "Sphere_4": "low", "Sphere_5": "low", "Sphere_6": "low"}
+            "Sphere_4": "low", "Sphere_5": "low", "Sphere_6": "low",
+            "Sphere_8": "high"}   # locked SpinView settings, background ~159, depth 0.85-0.91 like Sphere7
 
 
 def load_labels(data_dir=DATA_DIR):

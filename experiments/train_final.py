@@ -40,7 +40,7 @@ def main():
             print(f"{target} seed {s}: train MAE {fit:.1f} ({time.time() - t0:.0f}s)")
     meta = {"config": {k: (list(v) if isinstance(v, tuple) else v) for k, v in asdict(cfg).items()},
             "seeds": args.seeds, "targets": args.targets, "n_train": len(df),
-            "spheres": sorted(df["sphere"].unique()), "dataset": "data/processed/v1"}
+            "spheres": sorted(df["sphere"].unique()), "dataset": data.DATA_DIR.relative_to(data.ROOT).as_posix()}
     with open(MODELS / "cnn_config.json", "w") as f:
         json.dump(meta, f, indent=2)
 

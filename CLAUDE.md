@@ -9,7 +9,8 @@ Developing on ~100 µm spheres first, then scaling down to smaller bots.
   (units not yet confirmed, probably µm). All reported errors are in these z units.
 
 ## Layout
-- `data/processed/v1/` — the dataset: 328 crops (384x384 8-bit PNG) of 9 spheres + `labels.csv`, `qc.json`. Read its README.md.
+- `data/processed/v3/` — current dataset (default): 710 crops of 17 spheres = v1 + Sphere_8 (S8A–S8H). Read its README.md.
+- `data/processed/v2/`, `v1/` — older versions (604 crops/15 spheres, 328/9). `DEFOCUS_DATA=v1` or `v2` makes `defocus.data` load one instead.
 - `data/raw/` — raw sweeps, gitignored; originals are `../Sphere_*.zip`.
 - `tools/` — dataset building: `qc.py` (detect spheres, focus curves), `build_dataset.py` (crops + labels), `crop_spheres.py` (single sweep).
 - `defocus/` — library: `data.py` (loading, contrast groups), `splits.py`, `features.py` (radial profile + sharpness), `evaluate.py` (metrics + plots), `cnn.py`.
@@ -35,8 +36,13 @@ Use the project venv: `.venv/Scripts/python` (Windows). Run experiments as modul
 - Uneven coverage: S3 stops at +135, S6 at +60. Steps are 15 for sweeps 1–4 and 5/10 for 5–7.
 - S3 above about +100: the glass surface (scratches, debris) comes into focus in the background.
 - S4 has a debris particle touching the sphere around −30..+60.
+- Sphere_8 (2026-11-06) was shot with locked SpinView settings (background ~159) and is high-contrast.
+  S8B/S8C are a close pair that drifted together mid-sweep (magnetic); only their pre-drift frames are kept.
+  S8G/S8H are a close but stable pair. `tools/qc.py` masks neighbours now; before that, close pairs shared one focus curve.
+- Spheres closer than ~250 px center-to-center break `features.refine_center` (it gets pulled to the neighbour).
+- `models/` is trained on v3; `models/v1/` holds the models trained on v1, kept for comparison.
 
-## Current findings (see results/REPORT.md)
+## Current findings (see results/REPORT.md; v2 baseline numbers in results/v2_baseline.md)
 - |z| is easy (MAE ~7 baseline and CNN); the above/below-focus **sign** is the real problem.
 - Sign cue is illumination-dependent: CNN trained mostly on high-contrast flips the sign on low-contrast spheres.
 - LOSO overestimates when a sibling sphere from the same session is in training; quote leave-one-session-out too.

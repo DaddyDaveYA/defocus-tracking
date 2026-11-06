@@ -1,0 +1,6 @@
+signed seed 0: train MAE 4.6 (51s)
+signed seed 1: train MAE 5.5 (47s)
+signed seed 2: train MAE 5.2 (47s)
+abs seed 0: train MAE 2.5 (47s)
+abs seed 1: train MAE 3.0 (47s)
+abs seed 2: train MAE 2.9 (51s)
