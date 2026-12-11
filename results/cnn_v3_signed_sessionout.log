@@ -1,0 +1,10 @@
+device cuda, 710 crops, cfg Config(pool=2, crop=128, shift=4, epochs=120, batch=32, lr=0.002, wd=0.0001, contrast=(0.5, 1.5), brightness=0.08, noise=0.04, tta=True, amp=False)
+[losesso] held Sphere7   MAE    8.9  RMSE   11.5  (134s)
+[losesso] held Sphere_1  MAE    7.3  RMSE   11.9  (272s)
+[losesso] held Sphere_2  MAE   10.5  RMSE   17.7  (417s)
+[losesso] held Sphere_3  MAE   23.6  RMSE   34.2  (553s)
+[losesso] held Sphere_4  MAE   92.0  RMSE  146.0  (691s)
+[losesso] held Sphere_5  MAE  147.9  RMSE  190.3  (823s)
+[losesso] held Sphere_6  MAE  105.6  RMSE  154.7  (962s)
+[losesso] held Sphere_8  MAE   25.9  RMSE   43.0  (1032s)
+[losesso] CNN ensemble  MAE 36.6  RMSE 75.7  signflip 0.17  per-seed MAE [35.3 35.9 39.5]

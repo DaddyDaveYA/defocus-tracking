@@ -33,6 +33,6 @@ Excluded: spheres touching the frame edge or touching each other.
 Split by sphere (e.g. leave-one-sphere-out), never randomly by frame.
 
 ## Rebuilding
-tools/qc.py <root> qc.json   -> detects spheres, measures focus curves
-tools/build_dataset.py <root> qc.json <out>   -> crops + labels
+research/tools/qc.py <root> qc.json   -> detects spheres, measures focus curves
+research/tools/build_dataset.py <root> qc.json <out>   -> crops + labels
 (set the KEEP dict in build_dataset.py for new sweeps)

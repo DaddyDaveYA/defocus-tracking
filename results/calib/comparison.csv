@@ -1,0 +1,25 @@
+scheme,method,group,n,MAE,RMSE,abs_z_MAE,wrong_side
+loso,image_raw,all,710,39.721,89.05,11.411,0.186
+loso,image_raw,high contrast,595,25.532,62.682,8.548,0.121
+loso,image_raw,low contrast,115,113.137,169.205,26.223,0.54
+loso,image_ncc,all,710,40.868,86.847,12.253,0.183
+loso,image_ncc,high contrast,595,25.659,59.966,8.86,0.123
+loso,image_ncc,low contrast,115,119.557,167.215,29.806,0.506
+loso,image_ncc_samecontrast,all,710,37.555,75.811,16.253,0.172
+loso,image_ncc_samecontrast,high contrast,595,25.363,59.72,8.757,0.121
+loso,image_ncc_samecontrast,low contrast,115,100.633,130.502,55.04,0.448
+loso,CNN signed (for comparison),all,710,26.214,72.262,8.326,0.12
+loso,CNN signed (for comparison),high contrast,595,7.602,22.086,6.063,0.017
+loso,CNN signed (for comparison),low contrast,115,122.511,172.38,20.037,0.678
+losesso,image_raw,all,710,58.51,106.95,17.081,0.31
+losesso,image_raw,high contrast,595,47.952,90.086,15.314,0.268
+losesso,image_raw,low contrast,115,113.137,169.205,26.223,0.54
+losesso,image_ncc,all,710,65.068,114.596,15.157,0.341
+losesso,image_ncc,high contrast,595,54.536,101.322,12.325,0.31
+losesso,image_ncc,low contrast,115,119.557,167.215,29.806,0.506
+losesso,image_ncc_samecontrast,all,710,59.534,104.401,18.856,0.315
+losesso,image_ncc_samecontrast,high contrast,595,51.59,98.562,11.863,0.291
+losesso,image_ncc_samecontrast,low contrast,115,100.633,130.502,55.04,0.448
+losesso,CNN signed (for comparison),all,710,36.64,75.742,17.134,0.17
+losesso,CNN signed (for comparison),high contrast,595,20.303,35.884,16.158,0.074
+losesso,CNN signed (for comparison),low contrast,115,121.167,169.578,22.183,0.69

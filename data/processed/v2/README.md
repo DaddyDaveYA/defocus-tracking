@@ -28,5 +28,5 @@ dragged toward the neighbour and |z| errors jump to ~55.
 v1 spheres S1A-S7B are byte-identical to data/processed/v1.
 
 ## Rebuilding
-tools/qc.py <root> qc.json; tools/build_dataset.py <root> qc.json <out>. KEEP/ZMAX/SKIP_ODD5 in
+research/tools/qc.py <root> qc.json; research/tools/build_dataset.py <root> qc.json <out>. KEEP/ZMAX/SKIP_ODD5 in
 build_dataset.py hold the per-sphere choices above.

@@ -1,0 +1,19 @@
+710 real crops; blur rate per sphere 0.158-0.221
+[losesso] held Sphere7   k=0.165 sim 645 imgs  CNN MAE   9.1  matcher MAE   8.8  (144s)
+[losesso] held Sphere_1  k=0.165 sim 645 imgs  CNN MAE   7.3  matcher MAE  16.9  (276s)
+[losesso] held Sphere_2  k=0.165 sim 688 imgs  CNN MAE   6.7  matcher MAE  11.7  (416s)
+[losesso] held Sphere_3  k=0.165 sim 688 imgs  CNN MAE   6.3  matcher MAE  14.2  (557s)
+[losesso] held Sphere_4  k=0.165 sim 688 imgs  CNN MAE  17.1  matcher MAE  31.4  (698s)
+[losesso] held Sphere_5  k=0.165 sim 688 imgs  CNN MAE   6.6  matcher MAE  31.5  (840s)
+[losesso] held Sphere_6  k=0.165 sim 688 imgs  CNN MAE   6.2  matcher MAE  29.9  (982s)
+[losesso] held Sphere_8  k=0.183 sim 387 imgs  CNN MAE  16.3  matcher MAE  15.5  (1065s)
+ scheme                            method         group   n  MAE  RMSE  bias  MAE_near_30  MAE_far_100
+losesso             CNN, simulated sweeps           all 710 12.6  14.6  -9.3          7.6         15.3
+losesso             CNN, simulated sweeps high contrast 595 13.3  15.1 -11.4          8.0         16.5
+losesso             CNN, simulated sweeps  low contrast 115  8.9  11.4   1.3          5.8          9.1
+losesso         matcher, simulated stacks           all 710 17.0  20.6  -0.7         15.5         20.1
+losesso         matcher, simulated stacks high contrast 595 14.3  17.4  -6.8         10.6         18.7
+losesso         matcher, simulated stacks  low contrast 115 31.0  32.6  30.9         37.0         28.1
+losesso CNN, real sweeps (for comparison)           all 710  6.6   8.4  -3.2          5.6          8.4
+losesso CNN, real sweeps (for comparison) high contrast 595  6.4   7.7  -4.8          5.5          8.1
+losesso CNN, real sweeps (for comparison)  low contrast 115  7.8  11.4   5.1          6.1         10.2

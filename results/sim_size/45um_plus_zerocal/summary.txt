@@ -1,0 +1,15 @@
+data/raw/sweeps_45um/45micronSphere: 45 µm, side plus, blur rate None, focus offset 0, 2 folds x 3 seeds
+
+all       0..30     n=  243  MAE   9.7  bias  -8.5  slope 0.26
+all       30..120   n=  487  MAE  17.5  bias -17.5  slope 0.97
+all       120..200  n=  230  MAE  21.0  bias -21.0  slope 0.99
+all       0..90     n=  610  MAE  14.1  bias -13.6  slope 0.83
+all       all       n=  960  MAE  16.4  bias -16.0  slope 0.92
+isolated  0..30     n=   90  MAE   9.4  bias  -8.0  slope 0.28
+isolated  30..120   n=  193  MAE  16.2  bias -16.2  slope 0.98
+isolated  120..200  n=   90  MAE  17.5  bias -17.5  slope 1.00
+isolated  0..90     n=  235  MAE  13.4  bias -12.8  slope 0.85
+isolated  all       n=  373  MAE  14.9  bias -14.5  slope 0.94
+
+median prediction by true |z|:
+0:4 5:4 10:4 15:5 20:6 25:8 30:12 35:18 40:24 45:28 50:32 55:37 60:42 65:48 70:53 75:58 80:63 85:68 90:73 95:77 100:82 110:91 120:100 130:107 140:118 150:128 160:138 170:150 180:161 190:171 200:176

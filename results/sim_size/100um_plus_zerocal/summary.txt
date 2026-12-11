@@ -1,0 +1,15 @@
+data/raw/sweeps_100um_1111/100micronSphere: 100 µm, side plus, blur rate None, focus offset 3, 3 folds x 3 seeds
+
+all       0..30     n=   38  MAE   6.1  bias  -3.8  slope 0.33
+all       30..120   n=   52  MAE  12.4  bias -12.4  slope 0.89
+all       120..200  n=   24  MAE  32.5  bias -32.5  slope 0.73
+all       0..90     n=   78  MAE   8.6  bias  -7.5  slope 0.83
+all       all       n=  114  MAE  14.5  bias -13.7  slope 0.81
+isolated  0..30     n=   24  MAE   6.0  bias  -3.9  slope 0.32
+isolated  30..120   n=   48  MAE  12.7  bias -12.7  slope 0.89
+isolated  120..200  n=   24  MAE  32.5  bias -32.5  slope 0.73
+isolated  0..90     n=   60  MAE   9.2  bias  -8.3  slope 0.84
+isolated  all       n=   96  MAE  16.0  bias -15.4  slope 0.81
+
+median prediction by true |z|:
+2:6 3:6 7:6 12:7 17:9 22:12 27:16 32:23 37:29 42:35 47:41 52:45 57:49 62:53 67:57 72:61 77:65 82:69 87:73 92:76 97:80 107:87 117:95 127:103 137:111 147:119 157:127 167:135 177:143 187:151 197:159

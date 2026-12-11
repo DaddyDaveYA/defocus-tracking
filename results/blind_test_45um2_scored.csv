@@ -1,0 +1,253 @@
+file,path,sphere,cx,cy,z_stage,note,side_conf,cal_sphere,z_abs_raw,z_abs_sd,z_abs,z,num,zt,side_ok,abs_err,err
+test1.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test1.tiff,4,934.8,230.2,,side uncertain,0.006,1,25.5,1.9,42.4,42.4,1,45,True,2.6000000000000014,2.6000000000000014
+test1.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test1.tiff,6,509.6,369.3,,side uncertain,0.005,2,24.0,1.5,41.0,41.0,1,45,True,4.0,4.0
+test1.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test1.tiff,7,1168.8,382.8,,side uncertain,0.004,3,29.6,1.3,46.0,46.0,1,45,True,1.0,1.0
+test1.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test1.tiff,10,1888.7,502.0,,side uncertain,0.003,5,32.3,0.7,48.3,48.3,1,45,True,3.299999999999997,3.299999999999997
+test1.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test1.tiff,11,622.5,592.5,,side uncertain,0.003,6,30.1,1.3,46.3,46.3,1,45,True,1.2999999999999972,1.2999999999999972
+test1.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test1.tiff,12,1650.6,648.9,,side uncertain,0.003,7,30.6,1.0,46.9,46.9,1,45,True,1.8999999999999986,1.8999999999999986
+test1.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test1.tiff,13,821.5,673.4,,side uncertain,0.003,8,30.8,1.0,47.0,47.0,1,45,True,2.0,2.0
+test1.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test1.tiff,14,625.6,704.4,,side uncertain,0.003,9,29.3,1.5,45.7,45.7,1,45,True,0.7000000000000028,0.7000000000000028
+test1.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test1.tiff,15,278.2,719.2,,side uncertain,0.006,10,25.0,1.5,41.9,41.9,1,45,True,3.1000000000000014,3.1000000000000014
+test1.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test1.tiff,16,2205.5,751.7,,side uncertain,0.009,11,31.5,1.8,47.6,47.6,1,45,True,2.6000000000000014,2.6000000000000014
+test1.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test1.tiff,19,1070.7,915.2,,side uncertain,0.005,12,30.1,1.3,46.4,46.4,1,45,True,1.3999999999999986,1.3999999999999986
+test1.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test1.tiff,20,1977.7,1043.4,,side uncertain,0.003,13,32.3,1.7,48.3,48.3,1,45,True,3.299999999999997,3.299999999999997
+test1.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test1.tiff,21,947.7,1179.0,,,0.013,14,31.2,1.7,47.3,47.3,1,45,True,2.299999999999997,2.299999999999997
+test1.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test1.tiff,23,676.2,1269.2,,side uncertain,0.003,15,30.3,1.4,46.5,46.5,1,45,True,1.5,1.5
+test1.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test1.tiff,25,1230.1,1326.5,,side uncertain,0.005,17,30.5,1.1,46.7,46.7,1,45,True,1.7000000000000028,1.7000000000000028
+test1.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test1.tiff,26,1898.1,1401.9,,side uncertain,0.006,18,31.7,1.0,47.8,47.8,1,45,True,2.799999999999997,2.799999999999997
+test1.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test1.tiff,27,1585.9,1475.5,,side uncertain,0.005,19,32.0,1.5,48.0,48.0,1,45,True,3.0,3.0
+test1.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test1.tiff,28,928.6,1494.8,,side uncertain,0.006,20,29.6,1.2,45.9,45.9,1,45,True,0.8999999999999986,0.8999999999999986
+test1.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test1.tiff,29,2043.2,1551.4,,side uncertain,0.005,21,30.3,1.3,46.5,46.5,1,45,True,1.5,1.5
+test1.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test1.tiff,30,1232.0,1772.5,,side uncertain,0.006,22,27.4,1.5,44.0,44.0,1,45,True,1.0,1.0
+test1.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test1.tiff,31,1479.1,1803.3,,side uncertain,0.005,23,29.0,1.2,45.4,45.4,1,45,True,0.3999999999999986,0.3999999999999986
+test10.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test10.tiff,3,933.9,228.1,,side uncertain; beyond the calibration frames (extrapolated),-0.0,1,136.9,0.2,141.3,-141.3,10,-140,True,1.3000000000000114,1.3000000000000114
+test10.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test10.tiff,5,508.2,367.8,,side uncertain; beyond the calibration frames (extrapolated),-0.001,2,136.5,0.3,140.8,-140.8,10,-140,True,0.8000000000000114,0.8000000000000114
+test10.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test10.tiff,6,1169.4,382.4,,side uncertain; beyond the calibration frames (extrapolated),-0.001,3,133.5,0.5,137.7,-137.7,10,-140,True,2.3000000000000114,2.3000000000000114
+test10.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test10.tiff,7,1888.6,501.0,,side uncertain; beyond the calibration frames (extrapolated),-0.001,5,133.4,0.4,137.6,-137.6,10,-140,True,2.4000000000000057,2.4000000000000057
+test10.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test10.tiff,8,622.0,592.5,,side uncertain; beyond the calibration frames (extrapolated),-0.001,6,137.0,0.7,141.4,-141.4,10,-140,True,1.4000000000000057,1.4000000000000057
+test10.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test10.tiff,9,1650.6,648.1,,side uncertain; beyond the calibration frames (extrapolated),-0.001,7,132.3,0.4,136.4,-136.4,10,-140,True,3.5999999999999943,3.5999999999999943
+test10.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test10.tiff,10,815.6,675.2,,side uncertain; beyond the calibration frames (extrapolated),-0.002,8,135.6,0.1,139.9,-139.9,10,-140,True,0.09999999999999432,0.09999999999999432
+test10.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test10.tiff,11,625.0,704.8,,side uncertain; beyond the calibration frames (extrapolated),-0.001,9,135.6,0.4,139.9,-139.9,10,-140,True,0.09999999999999432,0.09999999999999432
+test10.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test10.tiff,12,276.8,718.4,,side uncertain; beyond the calibration frames (extrapolated),-0.001,10,135.3,0.5,139.6,-139.6,10,-140,True,0.4000000000000057,0.4000000000000057
+test10.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test10.tiff,13,2203.0,759.4,,side uncertain; beyond the calibration frames (extrapolated),0.0,11,118.7,1.4,134.7,134.7,10,-140,False,5.300000000000011,274.7
+test10.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test10.tiff,14,1065.5,915.6,,side uncertain; beyond the calibration frames (extrapolated),-0.0,12,135.1,0.4,139.4,-139.4,10,-140,True,0.5999999999999943,0.5999999999999943
+test10.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test10.tiff,15,1978.2,1043.4,,side uncertain; beyond the calibration frames (extrapolated),-0.001,13,137.5,0.3,141.8,-141.8,10,-140,True,1.8000000000000114,1.8000000000000114
+test10.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test10.tiff,16,947.9,1179.6,,side uncertain; beyond the calibration frames (extrapolated),-0.0,14,135.2,0.5,139.5,-139.5,10,-140,True,0.5,0.5
+test10.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test10.tiff,17,675.1,1268.9,,side uncertain; beyond the calibration frames (extrapolated),-0.0,15,139.4,0.2,143.9,-143.9,10,-140,True,3.9000000000000057,3.9000000000000057
+test10.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test10.tiff,18,1226.4,1348.0,,side uncertain; beyond the calibration frames (extrapolated),-0.001,17,137.1,0.5,141.5,-141.5,10,-140,True,1.5,1.5
+test10.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test10.tiff,19,1898.9,1404.4,,side uncertain; beyond the calibration frames (extrapolated),-0.0,18,135.8,0.5,140.1,-140.1,10,-140,True,0.09999999999999432,0.09999999999999432
+test10.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test10.tiff,20,1584.7,1476.0,,side uncertain; beyond the calibration frames (extrapolated),-0.001,19,136.0,0.4,140.3,-140.3,10,-140,True,0.30000000000001137,0.30000000000001137
+test10.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test10.tiff,21,928.2,1496.0,,side uncertain; beyond the calibration frames (extrapolated),-0.001,20,137.7,0.6,142.1,-142.1,10,-140,True,2.0999999999999943,2.0999999999999943
+test10.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test10.tiff,22,2043.7,1549.9,,side uncertain; beyond the calibration frames (extrapolated),-0.0,21,136.5,0.3,140.8,-140.8,10,-140,True,0.8000000000000114,0.8000000000000114
+test10.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test10.tiff,23,1231.7,1771.3,,side uncertain; beyond the calibration frames (extrapolated),-0.0,22,135.6,0.3,139.9,-139.9,10,-140,True,0.09999999999999432,0.09999999999999432
+test10.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test10.tiff,24,1478.4,1802.4,,side uncertain; beyond the calibration frames (extrapolated),-0.001,23,136.4,0.3,140.8,-140.8,10,-140,True,0.8000000000000114,0.8000000000000114
+test11.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test11.tiff,2,933.6,227.4,,side uncertain; beyond the calibration frames (extrapolated),-0.001,1,196.0,0.7,203.0,-203.0,11,-190,True,13.0,13.0
+test11.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test11.tiff,4,507.9,367.3,,side uncertain; beyond the calibration frames (extrapolated),-0.001,2,186.6,1.1,193.1,-193.1,11,-190,True,3.0999999999999943,3.0999999999999943
+test11.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test11.tiff,5,1169.0,382.1,,side uncertain; beyond the calibration frames (extrapolated),-0.002,3,186.4,1.1,193.0,-193.0,11,-190,True,3.0,3.0
+test11.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test11.tiff,6,1888.4,500.5,,side uncertain; beyond the calibration frames (extrapolated),-0.001,5,177.3,0.9,183.5,-183.5,11,-190,True,6.5,6.5
+test11.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test11.tiff,7,622.1,592.1,,side uncertain; beyond the calibration frames (extrapolated),-0.002,6,186.0,1.0,192.5,-192.5,11,-190,True,2.5,2.5
+test11.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test11.tiff,8,1650.1,648.2,,side uncertain; beyond the calibration frames (extrapolated),-0.001,7,184.4,0.5,190.9,-190.9,11,-190,True,0.9000000000000057,0.9000000000000057
+test11.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test11.tiff,9,815.3,674.8,,side uncertain; beyond the calibration frames (extrapolated),-0.001,8,186.1,0.3,192.7,-192.7,11,-190,True,2.6999999999999886,2.6999999999999886
+test11.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test11.tiff,10,624.4,704.5,,side uncertain; beyond the calibration frames (extrapolated),-0.002,9,185.1,0.7,191.6,-191.6,11,-190,True,1.5999999999999943,1.5999999999999943
+test11.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test11.tiff,11,276.3,717.8,,side uncertain; beyond the calibration frames (extrapolated),-0.001,10,190.3,1.0,197.0,-197.0,11,-190,True,7.0,7.0
+test11.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test11.tiff,12,2202.6,759.0,,side uncertain; beyond the calibration frames (extrapolated),-0.002,11,198.8,0.8,206.0,-206.0,11,-190,True,16.0,16.0
+test11.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test11.tiff,13,1065.1,915.0,,side uncertain; beyond the calibration frames (extrapolated),-0.001,12,188.4,1.1,195.1,-195.1,11,-190,True,5.099999999999994,5.099999999999994
+test11.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test11.tiff,14,1977.9,1043.2,,side uncertain; beyond the calibration frames (extrapolated),-0.001,13,190.5,0.7,197.3,-197.3,11,-190,True,7.300000000000011,7.300000000000011
+test11.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test11.tiff,15,947.7,1179.1,,side uncertain; beyond the calibration frames (extrapolated),-0.0,14,184.3,0.9,190.7,-190.7,11,-190,True,0.6999999999999886,0.6999999999999886
+test11.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test11.tiff,16,674.7,1268.5,,side uncertain; beyond the calibration frames (extrapolated),-0.001,15,187.9,0.4,194.6,-194.6,11,-190,True,4.599999999999994,4.599999999999994
+test11.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test11.tiff,17,1225.0,1353.9,,side uncertain; beyond the calibration frames (extrapolated),-0.001,17,187.7,1.3,194.3,-194.3,11,-190,True,4.300000000000011,4.300000000000011
+test11.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test11.tiff,18,1898.8,1404.4,,side uncertain; beyond the calibration frames (extrapolated),-0.001,18,186.3,0.6,192.9,-192.9,11,-190,True,2.9000000000000057,2.9000000000000057
+test11.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test11.tiff,19,1588.4,1487.7,,side uncertain; beyond the calibration frames (extrapolated),-0.001,19,188.7,0.7,195.4,-195.4,11,-190,True,5.400000000000006,5.400000000000006
+test11.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test11.tiff,20,928.2,1496.0,,side uncertain; beyond the calibration frames (extrapolated),-0.001,20,187.7,1.6,194.3,-194.3,11,-190,True,4.300000000000011,4.300000000000011
+test11.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test11.tiff,21,2043.5,1549.2,,side uncertain; beyond the calibration frames (extrapolated),-0.001,21,186.1,0.8,192.7,-192.7,11,-190,True,2.6999999999999886,2.6999999999999886
+test11.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test11.tiff,22,1231.5,1770.6,,side uncertain; beyond the calibration frames (extrapolated),-0.001,22,184.8,0.9,191.3,-191.3,11,-190,True,1.3000000000000114,1.3000000000000114
+test11.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test11.tiff,23,1478.3,1801.7,,side uncertain; beyond the calibration frames (extrapolated),-0.001,23,183.8,1.3,190.3,-190.3,11,-190,True,0.30000000000001137,0.30000000000001137
+test12.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test12.tiff,3,935.3,232.6,,side uncertain; beyond the calibration frames (extrapolated),0.001,1,140.5,1.9,156.6,156.6,12,170,True,13.400000000000006,13.400000000000006
+test12.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test12.tiff,5,510.2,371.4,,side uncertain; beyond the calibration frames (extrapolated),-0.0,2,155.6,1.1,160.8,-160.8,12,170,False,9.199999999999989,330.8
+test12.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test12.tiff,6,1168.2,384.0,,side uncertain; beyond the calibration frames (extrapolated),-0.0,3,166.6,2.5,172.2,-172.2,12,170,False,2.1999999999999886,342.2
+test12.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test12.tiff,7,1888.2,502.7,,side uncertain; beyond the calibration frames (extrapolated),0.0,5,137.5,1.1,153.6,153.6,12,170,True,16.400000000000006,16.400000000000006
+test12.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test12.tiff,8,622.7,594.1,,side uncertain; beyond the calibration frames (extrapolated),0.001,6,135.6,1.6,151.7,151.7,12,170,True,18.30000000000001,18.30000000000001
+test12.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test12.tiff,9,1650.4,651.1,,side uncertain; beyond the calibration frames (extrapolated),0.0,7,144.2,1.2,160.3,160.3,12,170,True,9.699999999999989,9.699999999999989
+test12.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test12.tiff,10,821.7,675.5,,side uncertain; beyond the calibration frames (extrapolated),-0.001,8,159.8,1.4,165.2,-165.2,12,170,False,4.800000000000011,335.2
+test12.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test12.tiff,11,626.5,705.7,,side uncertain; beyond the calibration frames (extrapolated),0.001,9,138.4,1.1,154.5,154.5,12,170,True,15.5,15.5
+test12.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test12.tiff,12,279.1,720.1,,side uncertain; beyond the calibration frames (extrapolated),0.0,10,136.4,1.6,152.5,152.5,12,170,True,17.5,17.5
+test12.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test12.tiff,13,2204.4,753.1,,side uncertain; beyond the calibration frames (extrapolated),0.001,11,149.6,3.5,165.7,165.7,12,170,True,4.300000000000011,4.300000000000011
+test12.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test12.tiff,14,1070.8,916.7,,side uncertain; beyond the calibration frames (extrapolated),-0.0,12,164.9,2.0,170.5,-170.5,12,170,False,0.5,340.5
+test12.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test12.tiff,15,1976.8,1044.9,,side uncertain; beyond the calibration frames (extrapolated),-0.0,13,170.7,1.3,176.5,-176.5,12,170,False,6.5,346.5
+test12.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test12.tiff,16,948.7,1180.8,,side uncertain; beyond the calibration frames (extrapolated),0.001,14,144.6,1.6,160.7,160.7,12,170,True,9.300000000000011,9.300000000000011
+test12.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test12.tiff,17,676.8,1269.9,,side uncertain; beyond the calibration frames (extrapolated),-0.0,15,164.6,1.3,170.2,-170.2,12,170,False,0.19999999999998863,340.2
+test12.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test12.tiff,18,1229.5,1327.6,,side uncertain; beyond the calibration frames (extrapolated),0.0,17,146.6,2.1,162.7,162.7,12,170,True,7.300000000000011,7.300000000000011
+test12.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test12.tiff,19,1897.9,1403.2,,side uncertain; beyond the calibration frames (extrapolated),0.0,18,150.4,1.3,166.5,166.5,12,170,True,3.5,3.5
+test12.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test12.tiff,20,1585.5,1475.8,,side uncertain; beyond the calibration frames (extrapolated),-0.0,19,168.9,1.6,174.7,-174.7,12,170,False,4.699999999999989,344.7
+test12.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test12.tiff,21,928.5,1494.2,,side uncertain; beyond the calibration frames (extrapolated),-0.001,20,170.3,2.5,176.2,-176.2,12,170,False,6.199999999999989,346.2
+test12.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test12.tiff,22,2042.5,1553.2,,side uncertain; beyond the calibration frames (extrapolated),0.0,21,142.5,1.4,158.6,158.6,12,170,True,11.400000000000006,11.400000000000006
+test12.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test12.tiff,23,1232.0,1774.6,,side uncertain; beyond the calibration frames (extrapolated),0.0,22,141.3,0.8,157.4,157.4,12,170,True,12.599999999999994,12.599999999999994
+test12.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test12.tiff,24,1478.9,1805.0,,side uncertain; beyond the calibration frames (extrapolated),0.0,23,141.6,2.0,157.7,157.7,12,170,True,12.300000000000011,12.300000000000011
+test2.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test2.tiff,4,934.1,228.8,,side uncertain; beyond the calibration frames (extrapolated),-0.0,1,92.0,0.4,94.3,-94.3,2,-95,True,0.7000000000000028,0.7000000000000028
+test2.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test2.tiff,6,508.4,368.4,,side uncertain; beyond the calibration frames (extrapolated),-0.001,2,92.0,0.4,94.4,-94.4,2,-95,True,0.5999999999999943,0.5999999999999943
+test2.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test2.tiff,7,1169.1,382.6,,side uncertain; beyond the calibration frames (extrapolated),-0.002,3,87.6,0.4,89.8,-89.8,2,-95,True,5.200000000000003,5.200000000000003
+test2.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test2.tiff,10,1888.7,501.4,,side uncertain; beyond the calibration frames (extrapolated),-0.0,5,88.1,0.7,90.3,-90.3,2,-95,True,4.700000000000003,4.700000000000003
+test2.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test2.tiff,11,622.0,592.8,,side uncertain; beyond the calibration frames (extrapolated),-0.001,6,91.5,0.3,93.9,-93.9,2,-95,True,1.0999999999999943,1.0999999999999943
+test2.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test2.tiff,12,1650.6,648.5,,side uncertain; beyond the calibration frames (extrapolated),-0.001,7,88.5,0.4,90.7,-90.7,2,-95,True,4.299999999999997,4.299999999999997
+test2.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test2.tiff,13,815.7,675.4,,side uncertain; beyond the calibration frames (extrapolated),-0.003,8,92.2,0.4,94.5,-94.5,2,-95,True,0.5,0.5
+test2.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test2.tiff,14,625.3,705.2,,side uncertain; beyond the calibration frames (extrapolated),-0.001,9,89.1,0.4,91.3,-91.3,2,-95,True,3.700000000000003,3.700000000000003
+test2.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test2.tiff,15,277.2,718.7,,side uncertain; beyond the calibration frames (extrapolated),-0.001,10,88.8,0.3,91.0,-91.0,2,-95,True,4.0,4.0
+test2.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test2.tiff,16,2203.3,759.5,,side uncertain; beyond the calibration frames (extrapolated),-0.003,11,97.1,0.8,99.7,-99.7,2,-95,True,4.700000000000003,4.700000000000003
+test2.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test2.tiff,19,1065.7,916.1,,side uncertain; beyond the calibration frames (extrapolated),-0.001,12,89.6,0.6,91.8,-91.8,2,-95,True,3.200000000000003,3.200000000000003
+test2.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test2.tiff,20,1977.9,1043.6,,side uncertain; beyond the calibration frames (extrapolated),-0.002,13,94.3,0.5,96.7,-96.7,2,-95,True,1.7000000000000028,1.7000000000000028
+test2.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test2.tiff,21,947.9,1179.7,,side uncertain; beyond the calibration frames (extrapolated),-0.001,14,87.5,0.5,89.6,-89.6,2,-95,True,5.400000000000006,5.400000000000006
+test2.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test2.tiff,22,675.3,1269.1,,side uncertain; beyond the calibration frames (extrapolated),-0.001,15,95.2,0.1,97.7,-97.7,2,-95,True,2.700000000000003,2.700000000000003
+test2.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test2.tiff,23,1230.4,1327.9,,side uncertain; beyond the calibration frames (extrapolated),-0.001,17,89.7,0.4,91.9,-91.9,2,-95,True,3.0999999999999943,3.0999999999999943
+test2.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test2.tiff,24,1898.6,1404.1,,side uncertain; beyond the calibration frames (extrapolated),-0.001,18,90.7,0.6,92.9,-92.9,2,-95,True,2.0999999999999943,2.0999999999999943
+test2.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test2.tiff,25,1584.7,1476.1,,side uncertain; beyond the calibration frames (extrapolated),-0.002,19,91.6,0.5,93.9,-93.9,2,-95,True,1.0999999999999943,1.0999999999999943
+test2.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test2.tiff,26,928.2,1495.8,,side uncertain; beyond the calibration frames (extrapolated),-0.0,20,90.1,0.6,92.4,-92.4,2,-95,True,2.5999999999999943,2.5999999999999943
+test2.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test2.tiff,27,2043.6,1550.6,,side uncertain; beyond the calibration frames (extrapolated),-0.001,21,92.9,0.3,95.3,-95.3,2,-95,True,0.29999999999999716,0.29999999999999716
+test2.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test2.tiff,28,1231.6,1771.9,,side uncertain; beyond the calibration frames (extrapolated),0.0,22,74.6,0.3,90.5,90.5,2,-95,False,4.5,185.5
+test2.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test2.tiff,29,1478.2,1803.0,,side uncertain; beyond the calibration frames (extrapolated),-0.001,23,92.8,0.4,95.2,-95.2,2,-95,True,0.20000000000000284,0.20000000000000284
+test3.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test3.tiff,4,935.1,231.8,,side uncertain; beyond the calibration frames (extrapolated),0.001,1,104.5,1.5,120.4,120.4,3,130,True,9.599999999999994,9.599999999999994
+test3.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test3.tiff,6,510.0,370.6,,side uncertain; beyond the calibration frames (extrapolated),0.0,2,101.6,1.8,117.5,117.5,3,130,True,12.5,12.5
+test3.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test3.tiff,7,1168.3,383.6,,side uncertain; beyond the calibration frames (extrapolated),-0.0,3,128.1,1.4,132.0,-132.0,3,130,False,2.0,262.0
+test3.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test3.tiff,8,1888.3,502.4,,side uncertain; beyond the calibration frames (extrapolated),0.0,5,108.9,1.8,124.8,124.8,3,130,True,5.200000000000003,5.200000000000003
+test3.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test3.tiff,9,622.4,593.4,,side uncertain; beyond the calibration frames (extrapolated),0.001,6,105.2,1.7,121.2,121.2,3,130,True,8.799999999999997,8.799999999999997
+test3.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test3.tiff,10,1650.4,650.0,,side uncertain; beyond the calibration frames (extrapolated),0.001,7,109.2,1.7,125.2,125.2,3,130,True,4.799999999999997,4.799999999999997
+test3.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test3.tiff,11,821.6,674.8,,side uncertain; beyond the calibration frames (extrapolated),-0.001,8,125.5,1.3,129.3,-129.3,3,130,False,0.6999999999999886,259.3
+test3.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test3.tiff,12,626.2,705.0,,side uncertain; beyond the calibration frames (extrapolated),0.001,9,105.1,1.7,121.1,121.1,3,130,True,8.900000000000006,8.900000000000006
+test3.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test3.tiff,13,278.8,719.8,,side uncertain; beyond the calibration frames (extrapolated),0.0,10,103.3,1.9,119.2,119.2,3,130,True,10.799999999999997,10.799999999999997
+test3.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test3.tiff,14,2205.0,752.4,,side uncertain; beyond the calibration frames (extrapolated),0.002,11,108.3,1.6,124.3,124.3,3,130,True,5.700000000000003,5.700000000000003
+test3.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test3.tiff,17,1070.8,916.0,,side uncertain; beyond the calibration frames (extrapolated),0.0,12,109.6,1.7,125.6,125.6,3,130,True,4.400000000000006,4.400000000000006
+test3.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test3.tiff,18,1977.1,1044.4,,side uncertain; beyond the calibration frames (extrapolated),0.001,13,110.9,1.9,126.9,126.9,3,130,True,3.0999999999999943,3.0999999999999943
+test3.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test3.tiff,19,948.5,1180.3,,side uncertain; beyond the calibration frames (extrapolated),0.003,14,108.6,1.8,124.6,124.6,3,130,True,5.400000000000006,5.400000000000006
+test3.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test3.tiff,20,676.4,1269.6,,side uncertain; beyond the calibration frames (extrapolated),0.0,15,108.7,1.9,124.7,124.7,3,130,True,5.299999999999997,5.299999999999997
+test3.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test3.tiff,21,1229.6,1326.9,,side uncertain; beyond the calibration frames (extrapolated),0.001,17,109.2,2.2,125.2,125.2,3,130,True,4.799999999999997,4.799999999999997
+test3.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test3.tiff,22,1897.9,1402.7,,side uncertain; beyond the calibration frames (extrapolated),0.0,18,114.8,1.4,130.8,130.8,3,130,True,0.8000000000000114,0.8000000000000114
+test3.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test3.tiff,23,1585.6,1475.6,,side uncertain; beyond the calibration frames (extrapolated),0.0,19,112.9,1.6,128.9,128.9,3,130,True,1.0999999999999943,1.0999999999999943
+test3.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test3.tiff,24,928.4,1494.4,,side uncertain; beyond the calibration frames (extrapolated),0.0,20,109.1,2.6,125.1,125.1,3,130,True,4.900000000000006,4.900000000000006
+test3.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test3.tiff,25,2042.7,1552.5,,side uncertain; beyond the calibration frames (extrapolated),0.0,21,109.2,1.5,125.2,125.2,3,130,True,4.799999999999997,4.799999999999997
+test3.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test3.tiff,26,1231.8,1773.6,,side uncertain; beyond the calibration frames (extrapolated),0.0,22,106.2,1.9,122.2,122.2,3,130,True,7.799999999999997,7.799999999999997
+test3.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test3.tiff,27,1478.9,1804.3,,side uncertain; beyond the calibration frames (extrapolated),0.0,23,107.6,2.2,123.5,123.5,3,130,True,6.5,6.5
+test4.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test4.tiff,4,934.9,230.6,,side uncertain,0.004,1,39.3,2.0,55.0,55.0,4,60,True,5.0,5.0
+test4.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test4.tiff,6,509.8,369.7,,side uncertain,0.003,2,37.8,1.0,53.5,53.5,4,60,True,6.5,6.5
+test4.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test4.tiff,7,1168.7,383.1,,side uncertain,0.004,3,44.5,1.0,60.3,60.3,4,60,True,0.29999999999999716,0.29999999999999716
+test4.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test4.tiff,10,1888.7,502.3,,side uncertain,0.003,5,46.9,0.6,62.7,62.7,4,60,True,2.700000000000003,2.700000000000003
+test4.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test4.tiff,11,622.5,592.9,,side uncertain,0.004,6,43.8,0.7,59.6,59.6,4,60,True,0.3999999999999986,0.3999999999999986
+test4.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test4.tiff,12,1650.6,649.3,,side uncertain,0.004,7,45.2,0.5,61.0,61.0,4,60,True,1.0,1.0
+test4.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test4.tiff,13,821.5,674.1,,side uncertain,0.004,8,46.4,1.0,62.2,62.2,4,60,True,2.200000000000003,2.200000000000003
+test4.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test4.tiff,14,625.8,704.6,,side uncertain,0.004,9,42.8,0.4,58.6,58.6,4,60,True,1.3999999999999986,1.3999999999999986
+test4.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test4.tiff,15,278.4,719.5,,side uncertain,0.006,10,37.5,1.0,53.3,53.3,4,60,True,6.700000000000003,6.700000000000003
+test4.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test4.tiff,16,2205.4,752.0,,side uncertain,0.01,11,45.5,1.4,61.3,61.3,4,60,True,1.2999999999999972,1.2999999999999972
+test4.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test4.tiff,19,1070.7,915.6,,side uncertain,0.005,12,45.4,0.9,61.2,61.2,4,60,True,1.2000000000000028,1.2000000000000028
+test4.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test4.tiff,20,1977.6,1043.6,,side uncertain,0.005,13,46.1,0.8,61.9,61.9,4,60,True,1.8999999999999986,1.8999999999999986
+test4.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test4.tiff,21,948.1,1179.7,,side uncertain,0.008,14,45.5,1.0,61.3,61.3,4,60,True,1.2999999999999972,1.2999999999999972
+test4.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test4.tiff,22,676.3,1269.4,,side uncertain,0.005,15,44.4,0.8,60.2,60.2,4,60,True,0.20000000000000284,0.20000000000000284
+test4.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test4.tiff,23,1230.1,1326.7,,side uncertain,0.006,17,44.4,0.6,60.2,60.2,4,60,True,0.20000000000000284,0.20000000000000284
+test4.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test4.tiff,24,1898.1,1402.1,,side uncertain,0.006,18,46.7,0.9,62.5,62.5,4,60,True,2.5,2.5
+test4.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test4.tiff,25,1585.9,1475.7,,side uncertain,0.007,19,47.4,1.4,63.2,63.2,4,60,True,3.200000000000003,3.200000000000003
+test4.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test4.tiff,26,928.4,1494.9,,side uncertain,0.006,20,43.6,0.8,59.4,59.4,4,60,True,0.6000000000000014,0.6000000000000014
+test4.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test4.tiff,27,2043.1,1551.7,,side uncertain,0.007,21,44.5,0.9,60.3,60.3,4,60,True,0.29999999999999716,0.29999999999999716
+test4.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test4.tiff,28,1232.0,1772.8,,side uncertain,0.009,22,40.5,0.9,56.3,56.3,4,60,True,3.700000000000003,3.700000000000003
+test4.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test4.tiff,29,1479.0,1803.6,,side uncertain,0.006,23,43.5,0.4,59.3,59.3,4,60,True,0.7000000000000028,0.7000000000000028
+test5.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test5.tiff,4,935.0,231.3,,side uncertain; beyond the calibration frames (extrapolated),0.001,1,80.1,0.9,96.0,96.0,5,100,True,4.0,4.0
+test5.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test5.tiff,6,509.9,370.2,,side uncertain; beyond the calibration frames (extrapolated),0.001,2,77.2,0.7,93.1,93.1,5,100,True,6.900000000000006,6.900000000000006
+test5.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test5.tiff,7,1168.5,383.4,,side uncertain; beyond the calibration frames (extrapolated),0.002,3,82.9,1.1,98.8,98.8,5,100,True,1.2000000000000028,1.2000000000000028
+test5.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test5.tiff,8,1888.6,502.4,,side uncertain; beyond the calibration frames (extrapolated),0.001,5,83.4,1.6,99.3,99.3,5,100,True,0.7000000000000028,0.7000000000000028
+test5.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test5.tiff,9,622.5,593.1,,side uncertain; beyond the calibration frames (extrapolated),0.001,6,82.2,1.6,98.1,98.1,5,100,True,1.9000000000000057,1.9000000000000057
+test5.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test5.tiff,10,1650.6,649.6,,side uncertain; beyond the calibration frames (extrapolated),-0.0,7,99.7,0.3,102.4,-102.4,5,100,False,2.4000000000000057,202.4
+test5.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test5.tiff,11,821.5,674.7,,side uncertain; beyond the calibration frames (extrapolated),0.001,8,83.1,1.5,99.0,99.0,5,100,True,1.0,1.0
+test5.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test5.tiff,12,626.1,704.8,,side uncertain; beyond the calibration frames (extrapolated),0.001,9,82.7,1.4,98.7,98.7,5,100,True,1.2999999999999972,1.2999999999999972
+test5.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test5.tiff,13,278.7,719.7,,side uncertain; beyond the calibration frames (extrapolated),0.001,10,76.4,0.6,92.3,92.3,5,100,True,7.700000000000003,7.700000000000003
+test5.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test5.tiff,14,2205.2,752.2,,side uncertain; beyond the calibration frames (extrapolated),0.004,11,83.7,1.1,99.6,99.6,5,100,True,0.4000000000000057,0.4000000000000057
+test5.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test5.tiff,17,1070.7,915.9,,side uncertain; beyond the calibration frames (extrapolated),0.001,12,85.2,1.3,101.1,101.1,5,100,True,1.0999999999999943,1.0999999999999943
+test5.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test5.tiff,18,1977.5,1044.2,,side uncertain; beyond the calibration frames (extrapolated),0.002,13,84.5,1.1,100.4,100.4,5,100,True,0.4000000000000057,0.4000000000000057
+test5.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test5.tiff,19,948.2,1179.9,,side uncertain; beyond the calibration frames (extrapolated),0.003,14,83.0,1.0,98.9,98.9,5,100,True,1.0999999999999943,1.0999999999999943
+test5.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test5.tiff,20,676.4,1269.5,,side uncertain; beyond the calibration frames (extrapolated),0.001,15,83.2,1.6,99.2,99.2,5,100,True,0.7999999999999972,0.7999999999999972
+test5.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test5.tiff,21,1229.9,1326.8,,side uncertain; beyond the calibration frames (extrapolated),0.001,17,84.0,1.4,99.9,99.9,5,100,True,0.09999999999999432,0.09999999999999432
+test5.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test5.tiff,22,1898.2,1402.7,,side uncertain; beyond the calibration frames (extrapolated),0.001,18,87.6,1.2,103.5,103.5,5,100,True,3.5,3.5
+test5.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test5.tiff,23,1585.7,1475.7,,side uncertain; beyond the calibration frames (extrapolated),0.001,19,86.9,1.4,102.9,102.9,5,100,True,2.9000000000000057,2.9000000000000057
+test5.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test5.tiff,24,928.5,1494.6,,side uncertain; beyond the calibration frames (extrapolated),0.002,20,83.5,1.2,99.5,99.5,5,100,True,0.5,0.5
+test5.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test5.tiff,25,2043.0,1552.2,,side uncertain; beyond the calibration frames (extrapolated),0.001,21,83.9,1.0,99.8,99.8,5,100,True,0.20000000000000284,0.20000000000000284
+test5.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test5.tiff,26,1231.9,1773.2,,side uncertain; beyond the calibration frames (extrapolated),0.001,22,80.3,1.0,96.2,96.2,5,100,True,3.799999999999997,3.799999999999997
+test5.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test5.tiff,27,1479.0,1804.1,,side uncertain; beyond the calibration frames (extrapolated),0.001,23,82.6,1.2,98.5,98.5,5,100,True,1.5,1.5
+test6.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test6.tiff,4,934.4,229.6,,side uncertain,-0.007,1,36.9,2.3,36.8,-36.8,6,-35,True,1.7999999999999972,1.7999999999999972
+test6.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test6.tiff,6,509.0,369.1,,side uncertain,-0.006,2,36.7,1.0,36.6,-36.6,6,-35,True,1.6000000000000014,1.6000000000000014
+test6.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test6.tiff,7,1168.9,382.7,,side uncertain,-0.008,3,31.2,2.0,30.8,-30.8,6,-35,True,4.199999999999999,4.199999999999999
+test6.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test6.tiff,10,1888.7,501.9,,side uncertain,-0.009,5,35.1,0.2,34.9,-34.9,6,-35,True,0.10000000000000142,0.10000000000000142
+test6.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test6.tiff,11,622.4,593.0,,side uncertain,-0.008,6,36.6,0.6,36.4,-36.4,6,-35,True,1.3999999999999986,1.3999999999999986
+test6.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test6.tiff,12,1650.5,648.9,,side uncertain,-0.009,7,34.0,1.0,33.7,-33.7,6,-35,True,1.2999999999999972,1.2999999999999972
+test6.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test6.tiff,13,821.0,673.2,,side uncertain,-0.008,8,35.0,0.4,34.7,-34.7,6,-35,True,0.29999999999999716,0.29999999999999716
+test6.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test6.tiff,14,625.6,705.3,,side uncertain,-0.009,9,34.7,1.6,34.4,-34.4,6,-35,True,0.6000000000000014,0.6000000000000014
+test6.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test6.tiff,15,277.8,718.9,,side uncertain,-0.007,10,33.9,1.8,33.7,-33.7,6,-35,True,1.2999999999999972,1.2999999999999972
+test6.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test6.tiff,16,2203.0,759.9,,,-0.014,11,43.6,1.6,43.8,-43.8,6,-35,True,8.799999999999997,8.799999999999997
+test6.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test6.tiff,19,1070.1,915.2,,side uncertain,-0.009,12,32.4,1.5,32.1,-32.1,6,-35,True,2.8999999999999986,2.8999999999999986
+test6.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test6.tiff,20,1977.8,1043.7,,side uncertain,-0.007,13,40.0,0.7,40.1,-40.1,6,-35,True,5.100000000000001,5.100000000000001
+test6.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test6.tiff,21,946.4,1180.7,,,-0.018,14,28.2,4.3,27.7,-27.7,6,-35,True,7.300000000000001,7.300000000000001
+test6.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test6.tiff,23,675.7,1269.2,,side uncertain,-0.008,15,38.8,0.6,38.7,-38.7,6,-35,True,3.700000000000003,3.700000000000003
+test6.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test6.tiff,25,1230.0,1327.2,,side uncertain,-0.01,17,36.7,1.0,36.6,-36.6,6,-35,True,1.6000000000000014,1.6000000000000014
+test6.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test6.tiff,26,1898.4,1403.9,,,-0.011,18,37.5,0.8,37.4,-37.4,6,-35,True,2.3999999999999986,2.3999999999999986
+test6.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test6.tiff,27,1585.2,1476.0,,,-0.011,19,37.1,1.0,37.0,-37.0,6,-35,True,2.0,2.0
+test6.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test6.tiff,28,928.3,1495.4,,,-0.011,20,36.3,1.1,36.1,-36.1,6,-35,True,1.1000000000000014,1.1000000000000014
+test6.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test6.tiff,29,2043.3,1551.1,,side uncertain,-0.01,21,39.5,1.1,39.5,-39.5,6,-35,True,4.5,4.5
+test6.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test6.tiff,30,1231.5,1772.2,,side uncertain,-0.008,22,36.5,1.5,36.3,-36.3,6,-35,True,1.2999999999999972,1.2999999999999972
+test6.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test6.tiff,31,1478.0,1803.2,,side uncertain,-0.008,23,37.7,0.8,37.7,-37.7,6,-35,True,2.700000000000003,2.700000000000003
+test7.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test7.tiff,4,934.7,229.3,,side uncertain; near focus,0.0,1,2.2,2.0,0.0,0.0,7,5,False,5.0,5.0
+test7.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test7.tiff,6,509.5,368.7,,side uncertain; near focus,0.0,2,2.0,1.6,0.0,0.0,7,5,False,5.0,5.0
+test7.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test7.tiff,7,1168.7,382.1,,side uncertain; near focus,0.0,3,2.2,1.4,0.0,0.0,7,5,False,5.0,5.0
+test7.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test7.tiff,10,1888.9,501.5,,side uncertain,0.003,5,4.9,0.2,18.2,18.2,7,5,True,13.2,13.2
+test7.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test7.tiff,11,622.3,591.0,,side uncertain; near focus,0.0,6,2.3,1.5,0.0,0.0,7,5,False,5.0,5.0
+test7.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test7.tiff,12,1651.2,648.0,,side uncertain; near focus,0.0,7,2.5,1.2,0.0,0.0,7,5,False,5.0,5.0
+test7.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test7.tiff,13,821.4,672.3,,side uncertain; near focus,0.0,8,2.9,1.1,0.0,0.0,7,5,False,5.0,5.0
+test7.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test7.tiff,14,625.4,703.8,,side uncertain; near focus,0.0,9,1.1,2.0,0.0,0.0,7,5,False,5.0,5.0
+test7.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test7.tiff,15,278.1,718.5,,side uncertain; near focus,0.0,10,1.5,1.7,0.0,0.0,7,5,False,5.0,5.0
+test7.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test7.tiff,16,2205.5,751.0,,side uncertain; near focus,-0.001,11,4.9,1.6,3.3,-3.3,7,5,False,1.7000000000000002,8.3
+test7.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test7.tiff,19,1070.5,914.7,,side uncertain; near focus,0.0,12,2.0,1.5,0.0,0.0,7,5,False,5.0,5.0
+test7.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test7.tiff,20,1977.8,1042.9,,side uncertain; near focus,-0.001,13,4.7,1.0,2.9,-2.9,7,5,False,2.1,7.9
+test7.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test7.tiff,21,946.9,1177.1,,side uncertain; near focus,0.0,14,3.2,1.4,0.0,0.0,7,5,False,5.0,5.0
+test7.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test7.tiff,23,676.1,1268.7,,side uncertain; near focus,0.0,15,3.3,0.9,0.0,0.0,7,5,False,5.0,5.0
+test7.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test7.tiff,25,1230.2,1326.1,,side uncertain,0.001,17,4.6,0.7,13.2,13.2,7,5,True,8.2,8.2
+test7.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test7.tiff,26,1898.1,1401.6,,side uncertain; near focus,-0.001,18,5.2,0.9,4.4,-4.4,7,5,False,0.5999999999999996,9.4
+test7.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test7.tiff,27,1586.8,1475.0,,side uncertain; near focus,-0.0,19,4.4,1.1,2.1,-2.1,7,5,False,2.9,7.1
+test7.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test7.tiff,28,928.2,1494.5,,side uncertain,0.006,20,4.5,0.7,12.2,12.2,7,5,True,7.199999999999999,7.199999999999999
+test7.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test7.tiff,29,2043.4,1550.8,,side uncertain,0.001,21,4.9,0.4,18.2,18.2,7,5,True,13.2,13.2
+test7.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test7.tiff,30,1232.0,1771.9,,side uncertain; near focus,0.0,22,3.5,0.9,0.0,0.0,7,5,False,5.0,5.0
+test7.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test7.tiff,31,1479.0,1802.7,,side uncertain; near focus,0.001,23,4.0,0.6,4.7,4.7,7,5,True,0.2999999999999998,0.2999999999999998
+test8.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test8.tiff,4,934.8,229.9,,side uncertain; near focus,0.0,1,2.4,1.8,0.0,0.0,8,15,False,15.0,15.0
+test8.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test8.tiff,6,509.6,369.0,,side uncertain; near focus,0.0,2,2.0,1.4,0.0,0.0,8,15,False,15.0,15.0
+test8.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test8.tiff,7,1168.9,382.5,,side uncertain; near focus,0.0,3,3.5,0.8,0.0,0.0,8,15,False,15.0,15.0
+test8.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test8.tiff,10,1888.9,501.9,,side uncertain,0.002,5,5.9,0.2,21.4,21.4,8,15,True,6.399999999999999,6.399999999999999
+test8.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test8.tiff,11,622.5,591.6,,side uncertain; near focus,0.0,6,2.8,1.2,0.0,0.0,8,15,False,15.0,15.0
+test8.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test8.tiff,12,1650.8,648.7,,side uncertain; near focus,0.0,7,3.8,0.7,0.4,0.4,8,15,True,14.6,14.6
+test8.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test8.tiff,13,821.5,673.2,,side uncertain; near focus,0.0,8,3.3,0.8,0.0,0.0,8,15,False,15.0,15.0
+test8.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test8.tiff,14,625.6,704.2,,side uncertain; near focus,0.0,9,1.6,1.8,0.0,0.0,8,15,False,15.0,15.0
+test8.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test8.tiff,15,278.2,718.9,,side uncertain; near focus,0.0,10,1.1,1.7,0.0,0.0,8,15,False,15.0,15.0
+test8.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test8.tiff,16,2205.7,751.5,,side uncertain,0.002,11,5.4,0.7,20.6,20.6,8,15,True,5.600000000000001,5.600000000000001
+test8.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test8.tiff,19,1070.7,915.1,,side uncertain; near focus,0.0,12,3.0,1.0,0.0,0.0,8,15,False,15.0,15.0
+test8.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test8.tiff,20,1977.8,1043.3,,side uncertain,0.001,13,6.4,0.3,22.2,22.2,8,15,True,7.199999999999999,7.199999999999999
+test8.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test8.tiff,21,947.0,1177.8,,side uncertain; near focus,0.002,14,4.0,0.9,4.8,4.8,8,15,True,10.2,10.2
+test8.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test8.tiff,23,676.2,1269.0,,side uncertain; near focus,0.0,15,3.7,0.6,0.0,0.0,8,15,False,15.0,15.0
+test8.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test8.tiff,25,1230.3,1326.4,,side uncertain; near focus,-0.0,17,5.1,0.8,4.0,-4.0,8,15,False,11.0,19.0
+test8.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test8.tiff,26,1898.2,1401.9,,side uncertain,0.001,18,6.6,0.5,22.4,22.4,8,15,True,7.399999999999999,7.399999999999999
+test8.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test8.tiff,27,1586.3,1475.5,,side uncertain,0.001,19,6.1,0.2,21.7,21.7,8,15,True,6.699999999999999,6.699999999999999
+test8.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test8.tiff,28,928.3,1494.8,,side uncertain,0.004,20,5.0,0.4,19.6,19.6,8,15,True,4.600000000000001,4.600000000000001
+test8.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test8.tiff,29,2043.3,1551.3,,side uncertain,0.001,21,4.9,0.3,18.6,18.6,8,15,True,3.6000000000000014,3.6000000000000014
+test8.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test8.tiff,30,1232.0,1772.3,,side uncertain; near focus,0.001,22,4.0,0.5,3.9,3.9,8,15,True,11.1,11.1
+test8.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test8.tiff,31,1478.9,1803.1,,side uncertain; near focus,0.002,23,4.2,0.4,7.4,7.4,8,15,True,7.6,7.6
+test9.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test9.tiff,4,934.5,229.7,,side uncertain,-0.003,1,13.3,2.5,14.4,-14.4,9,-15,True,0.5999999999999996,0.5999999999999996
+test9.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test9.tiff,6,509.1,369.3,,side uncertain,-0.005,2,14.2,1.9,15.1,-15.1,9,-15,True,0.09999999999999964,0.09999999999999964
+test9.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test9.tiff,7,1168.8,382.6,,side uncertain,-0.005,3,8.4,1.5,10.8,-10.8,9,-15,True,4.199999999999999,4.199999999999999
+test9.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test9.tiff,10,1888.7,501.8,,side uncertain,-0.007,5,11.8,1.2,13.4,-13.4,9,-15,True,1.5999999999999996,1.5999999999999996
+test9.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test9.tiff,11,622.5,593.0,,side uncertain,-0.005,6,11.5,1.9,13.2,-13.2,9,-15,True,1.8000000000000007,1.8000000000000007
+test9.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test9.tiff,12,1650.6,648.8,,side uncertain,-0.005,7,9.9,1.6,12.0,-12.0,9,-15,True,3.0,3.0
+test9.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test9.tiff,13,821.1,673.1,,side uncertain,-0.004,8,8.4,0.9,10.9,-10.9,9,-15,True,4.1,4.1
+test9.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test9.tiff,14,625.8,705.3,,side uncertain,-0.004,9,9.6,2.8,11.7,-11.7,9,-15,True,3.3000000000000007,3.3000000000000007
+test9.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test9.tiff,15,277.9,718.8,,side uncertain,-0.005,10,10.0,2.4,12.0,-12.0,9,-15,True,3.0,3.0
+test9.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test9.tiff,16,2203.4,755.7,,,-0.011,11,22.1,2.5,21.3,-21.3,9,-15,True,6.300000000000001,6.300000000000001
+test9.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test9.tiff,19,1070.1,915.3,,side uncertain,-0.005,12,7.8,1.4,10.4,-10.4,9,-15,True,4.6,4.6
+test9.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test9.tiff,20,1977.8,1043.6,,side uncertain,-0.007,13,17.4,1.2,17.5,-17.5,9,-15,True,2.5,2.5
+test9.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test9.tiff,21,946.3,1180.4,,,-0.019,14,8.0,1.3,10.6,-10.6,9,-15,True,4.4,4.4
+test9.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test9.tiff,23,675.8,1269.1,,side uncertain,-0.006,15,11.9,1.3,13.4,-13.4,9,-15,True,1.5999999999999996,1.5999999999999996
+test9.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test9.tiff,25,1230.1,1327.1,,side uncertain,-0.008,17,13.5,2.2,14.6,-14.6,9,-15,True,0.40000000000000036,0.40000000000000036
+test9.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test9.tiff,26,1898.4,1403.3,,side uncertain,-0.008,18,14.6,1.8,15.4,-15.4,9,-15,True,0.40000000000000036,0.40000000000000036
+test9.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test9.tiff,27,1585.6,1475.9,,side uncertain,-0.008,19,13.8,1.6,14.8,-14.8,9,-15,True,0.1999999999999993,0.1999999999999993
+test9.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test9.tiff,28,928.3,1495.3,,side uncertain,-0.009,20,13.8,2.0,14.8,-14.8,9,-15,True,0.1999999999999993,0.1999999999999993
+test9.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test9.tiff,29,2043.2,1551.3,,side uncertain,-0.007,21,18.2,1.5,18.0,-18.0,9,-15,True,3.0,3.0
+test9.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test9.tiff,30,1231.6,1772.4,,side uncertain,-0.007,22,13.3,2.0,14.5,-14.5,9,-15,True,0.5,0.5
+test9.tiff,data\raw\sweeps_45um_2\blind_test\test folder\test9.tiff,31,1478.3,1803.2,,side uncertain,-0.008,23,15.2,0.8,15.8,-15.8,9,-15,True,0.8000000000000007,0.8000000000000007

@@ -1,0 +1,8 @@
+calibration frames (|z|): [0, 10, 20, 30, 50, 75]
+21 spheres of ~45 µm (median diameter 68 px)
+blur radius (px) by |z|: 0:0.0  10:1.9  20:3.2  30:5.9  50:10.3  75:15.0
+trained model 1/3 on 903 simulated images (103s)
+trained model 2/3 on 903 simulated images (167s)
+trained model 3/3 on 903 simulated images (228s)
+model output -> real |z|: 4->0  3->10  5->20  11->30  34->50  59->75
+saved C:\Users\17178\Documents\UD MS Robotics\Lab\defocus-tracking\models\calib\45um2_plus  (229s).  Use: predict.py <frames> --calib models\calib\45um2_plus

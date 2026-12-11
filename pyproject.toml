@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "defocus-z"
+version = "0.1.0"
+description = "z position of microspheres / microrobots from brightfield defocus (Das lab, UD)"
+license = {text = "MIT"}
+requires-python = ">=3.8"   # the lab PC's tracker env looks like Python 3.8 (reqswindows.txt); syntax-checked for 3.8
+# unpinned on purpose: installed into the 2D tracker's environment, whose versions win
+dependencies = ["numpy", "scipy", "pandas", "opencv-python", "torch"]
+
+[tool.setuptools]
+packages = ["defocus_z"]

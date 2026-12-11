@@ -1,0 +1,434 @@
+test1.tiff sphere 0 at (1747,7): too close to frame edge, skipped
+test1.tiff: touching spheres at (1173,76) detected as one blob, skipped
+test1.tiff sphere 1 at (2315,90): too close to frame edge, skipped
+test1.tiff sphere 2 at (1944,88): too close to frame edge, skipped
+test1.tiff sphere 3 at (10,136): too close to frame edge, skipped
+test1.tiff: touching spheres at (2156,240) detected as one blob, skipped
+test1.tiff sphere 5 at (2422,318): too close to frame edge, skipped
+test1.tiff sphere 8 at (2330,415): too close to frame edge, skipped
+test1.tiff sphere 9 at (2406,422): too close to frame edge, skipped
+test1.tiff: touching spheres at (2047,739) detected as one blob, skipped
+test1.tiff: touching spheres at (1421,782) detected as one blob, skipped
+test1.tiff sphere 17 at (2379,833): too close to frame edge, skipped
+test1.tiff sphere 18 at (2435,883): too close to frame edge, skipped
+test1.tiff sphere 22 at (2413,1265): too close to frame edge, skipped
+test1.tiff sphere 24 at (2356,1315): too close to frame edge, skipped
+test10.tiff: touching spheres at (1172,74) detected as one blob, skipped
+test10.tiff sphere 0 at (2316,91): too close to frame edge, skipped
+test10.tiff sphere 1 at (1918,75): too close to frame edge, skipped
+test10.tiff sphere 2 at (10,133): too close to frame edge, skipped
+test10.tiff: touching spheres at (2157,239) detected as one blob, skipped
+test10.tiff sphere 4 at (2422,318): too close to frame edge, skipped
+test10.tiff: touching spheres at (2370,420) detected as one blob, skipped
+test10.tiff: touching spheres at (2047,738) detected as one blob, skipped
+test10.tiff: touching spheres at (1421,787) detected as one blob, skipped
+test10.tiff: touching spheres at (2394,860) detected as one blob, skipped
+test10.tiff: touching spheres at (2379,1283) detected as one blob, skipped
+test11.tiff: touching spheres at (1172,73) detected as one blob, skipped
+test11.tiff sphere 0 at (2316,91): too close to frame edge, skipped
+test11.tiff sphere 1 at (1922,78): too close to frame edge, skipped
+test11.tiff: touching spheres at (2157,239) detected as one blob, skipped
+test11.tiff sphere 3 at (2422,318): too close to frame edge, skipped
+test11.tiff: touching spheres at (2371,420) detected as one blob, skipped
+test11.tiff: touching spheres at (2047,737) detected as one blob, skipped
+test11.tiff: touching spheres at (1417,789) detected as one blob, skipped
+test11.tiff: touching spheres at (2396,861) detected as one blob, skipped
+test11.tiff: touching spheres at (2379,1283) detected as one blob, skipped
+test12.tiff: touching spheres at (1175,78) detected as one blob, skipped
+test12.tiff sphere 0 at (2313,92): too close to frame edge, skipped
+test12.tiff sphere 1 at (1905,69): too close to frame edge, skipped
+test12.tiff sphere 2 at (12,138): too close to frame edge, skipped
+test12.tiff: touching spheres at (2155,241) detected as one blob, skipped
+test12.tiff sphere 4 at (2421,320): too close to frame edge, skipped
+test12.tiff: touching spheres at (2369,420) detected as one blob, skipped
+test12.tiff: touching spheres at (2046,740) detected as one blob, skipped
+test12.tiff: touching spheres at (1420,784) detected as one blob, skipped
+test12.tiff: touching spheres at (2395,863) detected as one blob, skipped
+test12.tiff: touching spheres at (2378,1284) detected as one blob, skipped
+test2.tiff sphere 0 at (1746,7): too close to frame edge, skipped
+test2.tiff: touching spheres at (1172,75) detected as one blob, skipped
+test2.tiff sphere 1 at (2316,91): too close to frame edge, skipped
+test2.tiff sphere 2 at (1944,86): too close to frame edge, skipped
+test2.tiff sphere 3 at (10,134): too close to frame edge, skipped
+test2.tiff: touching spheres at (2157,239) detected as one blob, skipped
+test2.tiff sphere 5 at (2423,318): too close to frame edge, skipped
+test2.tiff sphere 8 at (2331,414): too close to frame edge, skipped
+test2.tiff sphere 9 at (2408,427): too close to frame edge, skipped
+test2.tiff: touching spheres at (2047,738) detected as one blob, skipped
+test2.tiff: touching spheres at (1421,785) detected as one blob, skipped
+test2.tiff sphere 17 at (2375,850): too close to frame edge, skipped
+test2.tiff sphere 18 at (2434,883): too close to frame edge, skipped
+test2.tiff: touching spheres at (2380,1283) detected as one blob, skipped
+test3.tiff sphere 0 at (1746,8): too close to frame edge, skipped
+test3.tiff: touching spheres at (1174,77) detected as one blob, skipped
+test3.tiff sphere 1 at (2314,91): too close to frame edge, skipped
+test3.tiff sphere 2 at (1943,86): too close to frame edge, skipped
+test3.tiff sphere 3 at (11,137): too close to frame edge, skipped
+test3.tiff: touching spheres at (2155,240) detected as one blob, skipped
+test3.tiff sphere 5 at (2422,319): too close to frame edge, skipped
+test3.tiff: touching spheres at (2368,419) detected as one blob, skipped
+test3.tiff: touching spheres at (2046,740) detected as one blob, skipped
+test3.tiff: touching spheres at (1420,784) detected as one blob, skipped
+test3.tiff sphere 15 at (2374,851): too close to frame edge, skipped
+test3.tiff sphere 16 at (2432,882): too close to frame edge, skipped
+test3.tiff: touching spheres at (2379,1283) detected as one blob, skipped
+test4.tiff sphere 0 at (1746,7): too close to frame edge, skipped
+test4.tiff: touching spheres at (1173,76) detected as one blob, skipped
+test4.tiff sphere 1 at (2315,91): too close to frame edge, skipped
+test4.tiff sphere 2 at (1944,88): too close to frame edge, skipped
+test4.tiff sphere 3 at (10,136): too close to frame edge, skipped
+test4.tiff: touching spheres at (2156,240) detected as one blob, skipped
+test4.tiff sphere 5 at (2422,318): too close to frame edge, skipped
+test4.tiff sphere 8 at (2330,415): too close to frame edge, skipped
+test4.tiff sphere 9 at (2406,422): too close to frame edge, skipped
+test4.tiff: touching spheres at (2047,739) detected as one blob, skipped
+test4.tiff: touching spheres at (1421,783) detected as one blob, skipped
+test4.tiff sphere 17 at (2379,833): too close to frame edge, skipped
+test4.tiff sphere 18 at (2435,884): too close to frame edge, skipped
+test4.tiff: touching spheres at (2380,1282) detected as one blob, skipped
+test5.tiff sphere 0 at (1746,7): too close to frame edge, skipped
+test5.tiff: touching spheres at (1174,77) detected as one blob, skipped
+test5.tiff sphere 1 at (2314,91): too close to frame edge, skipped
+test5.tiff sphere 2 at (1943,87): too close to frame edge, skipped
+test5.tiff sphere 3 at (11,137): too close to frame edge, skipped
+test5.tiff: touching spheres at (2155,240) detected as one blob, skipped
+test5.tiff sphere 5 at (2422,319): too close to frame edge, skipped
+test5.tiff: touching spheres at (2368,419) detected as one blob, skipped
+test5.tiff: touching spheres at (2046,739) detected as one blob, skipped
+test5.tiff: touching spheres at (1420,783) detected as one blob, skipped
+test5.tiff sphere 15 at (2379,834): too close to frame edge, skipped
+test5.tiff sphere 16 at (2434,883): too close to frame edge, skipped
+test5.tiff: touching spheres at (2379,1283) detected as one blob, skipped
+test6.tiff sphere 0 at (1746,6): too close to frame edge, skipped
+test6.tiff: touching spheres at (1172,75) detected as one blob, skipped
+test6.tiff sphere 1 at (2316,90): too close to frame edge, skipped
+test6.tiff sphere 2 at (1943,84): too close to frame edge, skipped
+test6.tiff sphere 3 at (10,135): too close to frame edge, skipped
+test6.tiff: touching spheres at (2157,240) detected as one blob, skipped
+test6.tiff sphere 5 at (2422,318): too close to frame edge, skipped
+test6.tiff sphere 8 at (2330,415): too close to frame edge, skipped
+test6.tiff sphere 9 at (2406,422): too close to frame edge, skipped
+test6.tiff: touching spheres at (2047,739) detected as one blob, skipped
+test6.tiff: touching spheres at (1420,783) detected as one blob, skipped
+test6.tiff sphere 17 at (2374,850): too close to frame edge, skipped
+test6.tiff sphere 18 at (2435,884): too close to frame edge, skipped
+test6.tiff sphere 22 at (2413,1266): too close to frame edge, skipped
+test6.tiff sphere 24 at (2355,1315): too close to frame edge, skipped
+test7.tiff sphere 0 at (1747,6): too close to frame edge, skipped
+test7.tiff: touching spheres at (1172,75) detected as one blob, skipped
+test7.tiff sphere 1 at (2316,89): too close to frame edge, skipped
+test7.tiff sphere 2 at (1945,88): too close to frame edge, skipped
+test7.tiff sphere 3 at (10,135): too close to frame edge, skipped
+test7.tiff: touching spheres at (2156,239) detected as one blob, skipped
+test7.tiff sphere 5 at (2422,317): too close to frame edge, skipped
+test7.tiff sphere 8 at (2330,414): too close to frame edge, skipped
+test7.tiff sphere 9 at (2407,422): too close to frame edge, skipped
+test7.tiff: touching spheres at (2047,738) detected as one blob, skipped
+test7.tiff: touching spheres at (1421,782) detected as one blob, skipped
+test7.tiff sphere 17 at (2380,832): too close to frame edge, skipped
+test7.tiff sphere 18 at (2435,883): too close to frame edge, skipped
+test7.tiff sphere 22 at (2413,1265): too close to frame edge, skipped
+test7.tiff sphere 24 at (2356,1314): too close to frame edge, skipped
+test8.tiff sphere 0 at (1747,6): too close to frame edge, skipped
+test8.tiff: touching spheres at (1172,75) detected as one blob, skipped
+test8.tiff sphere 1 at (2316,90): too close to frame edge, skipped
+test8.tiff sphere 2 at (1945,88): too close to frame edge, skipped
+test8.tiff sphere 3 at (10,135): too close to frame edge, skipped
+test8.tiff: touching spheres at (2156,239) detected as one blob, skipped
+test8.tiff sphere 5 at (2422,318): too close to frame edge, skipped
+test8.tiff sphere 8 at (2330,414): too close to frame edge, skipped
+test8.tiff sphere 9 at (2407,422): too close to frame edge, skipped
+test8.tiff: touching spheres at (2047,738) detected as one blob, skipped
+test8.tiff: touching spheres at (1421,782) detected as one blob, skipped
+test8.tiff sphere 17 at (2379,832): too close to frame edge, skipped
+test8.tiff sphere 18 at (2435,883): too close to frame edge, skipped
+test8.tiff sphere 22 at (2413,1265): too close to frame edge, skipped
+test8.tiff sphere 24 at (2356,1314): too close to frame edge, skipped
+test9.tiff sphere 0 at (1746,7): too close to frame edge, skipped
+test9.tiff: touching spheres at (1172,76) detected as one blob, skipped
+test9.tiff sphere 1 at (2316,90): too close to frame edge, skipped
+test9.tiff sphere 2 at (1943,83): too close to frame edge, skipped
+test9.tiff sphere 3 at (10,135): too close to frame edge, skipped
+test9.tiff: touching spheres at (2157,240) detected as one blob, skipped
+test9.tiff sphere 5 at (2422,318): too close to frame edge, skipped
+test9.tiff sphere 8 at (2330,415): too close to frame edge, skipped
+test9.tiff sphere 9 at (2407,423): too close to frame edge, skipped
+test9.tiff: touching spheres at (2047,739) detected as one blob, skipped
+test9.tiff: touching spheres at (1420,783) detected as one blob, skipped
+test9.tiff sphere 17 at (2374,850): too close to frame edge, skipped
+test9.tiff sphere 18 at (2435,884): too close to frame edge, skipped
+test9.tiff sphere 22 at (2413,1266): too close to frame edge, skipped
+test9.tiff sphere 24 at (2356,1315): too close to frame edge, skipped
+side decision: 21 calibration spheres with frames at z = [-50, -20, -10, 0, 10, 20, 30, 50, 75]
+       file  sphere     cx     cy z_stage      z  z_abs_raw  z_abs_sd  side_conf                                                         note
+ test1.tiff       4  934.8  230.2    None   42.4       25.5       1.9      0.006                                               side uncertain
+ test1.tiff       6  509.6  369.3    None   41.0       24.0       1.5      0.005                                               side uncertain
+ test1.tiff       7 1168.8  382.8    None   46.0       29.6       1.3      0.004                                               side uncertain
+ test1.tiff      10 1888.7  502.0    None   48.3       32.3       0.7      0.003                                               side uncertain
+ test1.tiff      11  622.5  592.5    None   46.3       30.1       1.3      0.003                                               side uncertain
+ test1.tiff      12 1650.6  648.9    None   46.9       30.6       1.0      0.003                                               side uncertain
+ test1.tiff      13  821.5  673.4    None   47.0       30.8       1.0      0.003                                               side uncertain
+ test1.tiff      14  625.6  704.4    None   45.7       29.3       1.5      0.003                                               side uncertain
+ test1.tiff      15  278.2  719.2    None   41.9       25.0       1.5      0.006                                               side uncertain
+ test1.tiff      16 2205.5  751.7    None   47.6       31.5       1.8      0.009                                               side uncertain
+ test1.tiff      19 1070.7  915.2    None   46.4       30.1       1.3      0.005                                               side uncertain
+ test1.tiff      20 1977.7 1043.4    None   48.3       32.3       1.7      0.003                                               side uncertain
+ test1.tiff      21  947.7 1179.0    None   47.3       31.2       1.7      0.013                                                             
+ test1.tiff      23  676.2 1269.2    None   46.5       30.3       1.4      0.003                                               side uncertain
+ test1.tiff      25 1230.1 1326.5    None   46.7       30.5       1.1      0.005                                               side uncertain
+ test1.tiff      26 1898.1 1401.9    None   47.8       31.7       1.0      0.006                                               side uncertain
+ test1.tiff      27 1585.9 1475.5    None   48.0       32.0       1.5      0.005                                               side uncertain
+ test1.tiff      28  928.6 1494.8    None   45.9       29.6       1.2      0.006                                               side uncertain
+ test1.tiff      29 2043.2 1551.4    None   46.5       30.3       1.3      0.005                                               side uncertain
+ test1.tiff      30 1232.0 1772.5    None   44.0       27.4       1.5      0.006                                               side uncertain
+ test1.tiff      31 1479.1 1803.3    None   45.4       29.0       1.2      0.005                                               side uncertain
+test10.tiff       3  933.9  228.1    None -141.3      136.9       0.2     -0.000 side uncertain; beyond the calibration frames (extrapolated)
+test10.tiff       5  508.2  367.8    None -140.8      136.5       0.3     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test10.tiff       6 1169.4  382.4    None -137.7      133.5       0.5     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test10.tiff       7 1888.6  501.0    None -137.6      133.4       0.4     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test10.tiff       8  622.0  592.5    None -141.4      137.0       0.7     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test10.tiff       9 1650.6  648.1    None -136.4      132.3       0.4     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test10.tiff      10  815.6  675.2    None -139.9      135.6       0.1     -0.002 side uncertain; beyond the calibration frames (extrapolated)
+test10.tiff      11  625.0  704.8    None -139.9      135.6       0.4     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test10.tiff      12  276.8  718.4    None -139.6      135.3       0.5     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test10.tiff      13 2203.0  759.4    None  134.7      118.7       1.4      0.000 side uncertain; beyond the calibration frames (extrapolated)
+test10.tiff      14 1065.5  915.6    None -139.4      135.1       0.4     -0.000 side uncertain; beyond the calibration frames (extrapolated)
+test10.tiff      15 1978.2 1043.4    None -141.8      137.5       0.3     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test10.tiff      16  947.9 1179.6    None -139.5      135.2       0.5     -0.000 side uncertain; beyond the calibration frames (extrapolated)
+test10.tiff      17  675.1 1268.9    None -143.9      139.4       0.2     -0.000 side uncertain; beyond the calibration frames (extrapolated)
+test10.tiff      18 1226.4 1348.0    None -141.5      137.1       0.5     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test10.tiff      19 1898.9 1404.4    None -140.1      135.8       0.5     -0.000 side uncertain; beyond the calibration frames (extrapolated)
+test10.tiff      20 1584.7 1476.0    None -140.3      136.0       0.4     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test10.tiff      21  928.2 1496.0    None -142.1      137.7       0.6     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test10.tiff      22 2043.7 1549.9    None -140.8      136.5       0.3     -0.000 side uncertain; beyond the calibration frames (extrapolated)
+test10.tiff      23 1231.7 1771.3    None -139.9      135.6       0.3     -0.000 side uncertain; beyond the calibration frames (extrapolated)
+test10.tiff      24 1478.4 1802.4    None -140.8      136.4       0.3     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test11.tiff       2  933.6  227.4    None -203.0      196.0       0.7     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test11.tiff       4  507.9  367.3    None -193.1      186.6       1.1     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test11.tiff       5 1169.0  382.1    None -193.0      186.4       1.1     -0.002 side uncertain; beyond the calibration frames (extrapolated)
+test11.tiff       6 1888.4  500.5    None -183.5      177.3       0.9     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test11.tiff       7  622.1  592.1    None -192.5      186.0       1.0     -0.002 side uncertain; beyond the calibration frames (extrapolated)
+test11.tiff       8 1650.1  648.2    None -190.9      184.4       0.5     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test11.tiff       9  815.3  674.8    None -192.7      186.1       0.3     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test11.tiff      10  624.4  704.5    None -191.6      185.1       0.7     -0.002 side uncertain; beyond the calibration frames (extrapolated)
+test11.tiff      11  276.3  717.8    None -197.0      190.3       1.0     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test11.tiff      12 2202.6  759.0    None -206.0      198.8       0.8     -0.002 side uncertain; beyond the calibration frames (extrapolated)
+test11.tiff      13 1065.1  915.0    None -195.1      188.4       1.1     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test11.tiff      14 1977.9 1043.2    None -197.3      190.5       0.7     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test11.tiff      15  947.7 1179.1    None -190.7      184.3       0.9     -0.000 side uncertain; beyond the calibration frames (extrapolated)
+test11.tiff      16  674.7 1268.5    None -194.6      187.9       0.4     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test11.tiff      17 1225.0 1353.9    None -194.3      187.7       1.3     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test11.tiff      18 1898.8 1404.4    None -192.9      186.3       0.6     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test11.tiff      19 1588.4 1487.7    None -195.4      188.7       0.7     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test11.tiff      20  928.2 1496.0    None -194.3      187.7       1.6     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test11.tiff      21 2043.5 1549.2    None -192.7      186.1       0.8     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test11.tiff      22 1231.5 1770.6    None -191.3      184.8       0.9     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test11.tiff      23 1478.3 1801.7    None -190.3      183.8       1.3     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test12.tiff       3  935.3  232.6    None  156.6      140.5       1.9      0.001 side uncertain; beyond the calibration frames (extrapolated)
+test12.tiff       5  510.2  371.4    None -160.8      155.6       1.1     -0.000 side uncertain; beyond the calibration frames (extrapolated)
+test12.tiff       6 1168.2  384.0    None -172.2      166.6       2.5     -0.000 side uncertain; beyond the calibration frames (extrapolated)
+test12.tiff       7 1888.2  502.7    None  153.6      137.5       1.1      0.000 side uncertain; beyond the calibration frames (extrapolated)
+test12.tiff       8  622.7  594.1    None  151.7      135.6       1.6      0.001 side uncertain; beyond the calibration frames (extrapolated)
+test12.tiff       9 1650.4  651.1    None  160.3      144.2       1.2      0.000 side uncertain; beyond the calibration frames (extrapolated)
+test12.tiff      10  821.7  675.5    None -165.2      159.8       1.4     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test12.tiff      11  626.5  705.7    None  154.5      138.4       1.1      0.001 side uncertain; beyond the calibration frames (extrapolated)
+test12.tiff      12  279.1  720.1    None  152.5      136.4       1.6      0.000 side uncertain; beyond the calibration frames (extrapolated)
+test12.tiff      13 2204.4  753.1    None  165.7      149.6       3.5      0.001 side uncertain; beyond the calibration frames (extrapolated)
+test12.tiff      14 1070.8  916.7    None -170.5      164.9       2.0     -0.000 side uncertain; beyond the calibration frames (extrapolated)
+test12.tiff      15 1976.8 1044.9    None -176.5      170.7       1.3     -0.000 side uncertain; beyond the calibration frames (extrapolated)
+test12.tiff      16  948.7 1180.8    None  160.7      144.6       1.6      0.001 side uncertain; beyond the calibration frames (extrapolated)
+test12.tiff      17  676.8 1269.9    None -170.2      164.6       1.3     -0.000 side uncertain; beyond the calibration frames (extrapolated)
+test12.tiff      18 1229.5 1327.6    None  162.7      146.6       2.1      0.000 side uncertain; beyond the calibration frames (extrapolated)
+test12.tiff      19 1897.9 1403.2    None  166.5      150.4       1.3      0.000 side uncertain; beyond the calibration frames (extrapolated)
+test12.tiff      20 1585.5 1475.8    None -174.7      168.9       1.6     -0.000 side uncertain; beyond the calibration frames (extrapolated)
+test12.tiff      21  928.5 1494.2    None -176.2      170.3       2.5     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+test12.tiff      22 2042.5 1553.2    None  158.6      142.5       1.4      0.000 side uncertain; beyond the calibration frames (extrapolated)
+test12.tiff      23 1232.0 1774.6    None  157.4      141.3       0.8      0.000 side uncertain; beyond the calibration frames (extrapolated)
+test12.tiff      24 1478.9 1805.0    None  157.7      141.6       2.0      0.000 side uncertain; beyond the calibration frames (extrapolated)
+ test2.tiff       4  934.1  228.8    None  -94.3       92.0       0.4     -0.000 side uncertain; beyond the calibration frames (extrapolated)
+ test2.tiff       6  508.4  368.4    None  -94.4       92.0       0.4     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test2.tiff       7 1169.1  382.6    None  -89.8       87.6       0.4     -0.002 side uncertain; beyond the calibration frames (extrapolated)
+ test2.tiff      10 1888.7  501.4    None  -90.3       88.1       0.7     -0.000 side uncertain; beyond the calibration frames (extrapolated)
+ test2.tiff      11  622.0  592.8    None  -93.9       91.5       0.3     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test2.tiff      12 1650.6  648.5    None  -90.7       88.5       0.4     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test2.tiff      13  815.7  675.4    None  -94.5       92.2       0.4     -0.003 side uncertain; beyond the calibration frames (extrapolated)
+ test2.tiff      14  625.3  705.2    None  -91.3       89.1       0.4     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test2.tiff      15  277.2  718.7    None  -91.0       88.8       0.3     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test2.tiff      16 2203.3  759.5    None  -99.7       97.1       0.8     -0.003 side uncertain; beyond the calibration frames (extrapolated)
+ test2.tiff      19 1065.7  916.1    None  -91.8       89.6       0.6     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test2.tiff      20 1977.9 1043.6    None  -96.7       94.3       0.5     -0.002 side uncertain; beyond the calibration frames (extrapolated)
+ test2.tiff      21  947.9 1179.7    None  -89.6       87.5       0.5     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test2.tiff      22  675.3 1269.1    None  -97.7       95.2       0.1     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test2.tiff      23 1230.4 1327.9    None  -91.9       89.7       0.4     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test2.tiff      24 1898.6 1404.1    None  -92.9       90.7       0.6     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test2.tiff      25 1584.7 1476.1    None  -93.9       91.6       0.5     -0.002 side uncertain; beyond the calibration frames (extrapolated)
+ test2.tiff      26  928.2 1495.8    None  -92.4       90.1       0.6     -0.000 side uncertain; beyond the calibration frames (extrapolated)
+ test2.tiff      27 2043.6 1550.6    None  -95.3       92.9       0.3     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test2.tiff      28 1231.6 1771.9    None   90.5       74.6       0.3      0.000 side uncertain; beyond the calibration frames (extrapolated)
+ test2.tiff      29 1478.2 1803.0    None  -95.2       92.8       0.4     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test3.tiff       4  935.1  231.8    None  120.4      104.5       1.5      0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test3.tiff       6  510.0  370.6    None  117.5      101.6       1.8      0.000 side uncertain; beyond the calibration frames (extrapolated)
+ test3.tiff       7 1168.3  383.6    None -132.0      128.1       1.4     -0.000 side uncertain; beyond the calibration frames (extrapolated)
+ test3.tiff       8 1888.3  502.4    None  124.8      108.9       1.8      0.000 side uncertain; beyond the calibration frames (extrapolated)
+ test3.tiff       9  622.4  593.4    None  121.2      105.2       1.7      0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test3.tiff      10 1650.4  650.0    None  125.2      109.2       1.7      0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test3.tiff      11  821.6  674.8    None -129.3      125.5       1.3     -0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test3.tiff      12  626.2  705.0    None  121.1      105.1       1.7      0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test3.tiff      13  278.8  719.8    None  119.2      103.3       1.9      0.000 side uncertain; beyond the calibration frames (extrapolated)
+ test3.tiff      14 2205.0  752.4    None  124.3      108.3       1.6      0.002 side uncertain; beyond the calibration frames (extrapolated)
+ test3.tiff      17 1070.8  916.0    None  125.6      109.6       1.7      0.000 side uncertain; beyond the calibration frames (extrapolated)
+ test3.tiff      18 1977.1 1044.4    None  126.9      110.9       1.9      0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test3.tiff      19  948.5 1180.3    None  124.6      108.6       1.8      0.003 side uncertain; beyond the calibration frames (extrapolated)
+ test3.tiff      20  676.4 1269.6    None  124.7      108.7       1.9      0.000 side uncertain; beyond the calibration frames (extrapolated)
+ test3.tiff      21 1229.6 1326.9    None  125.2      109.2       2.2      0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test3.tiff      22 1897.9 1402.7    None  130.8      114.8       1.4      0.000 side uncertain; beyond the calibration frames (extrapolated)
+ test3.tiff      23 1585.6 1475.6    None  128.9      112.9       1.6      0.000 side uncertain; beyond the calibration frames (extrapolated)
+ test3.tiff      24  928.4 1494.4    None  125.1      109.1       2.6      0.000 side uncertain; beyond the calibration frames (extrapolated)
+ test3.tiff      25 2042.7 1552.5    None  125.2      109.2       1.5      0.000 side uncertain; beyond the calibration frames (extrapolated)
+ test3.tiff      26 1231.8 1773.6    None  122.2      106.2       1.9      0.000 side uncertain; beyond the calibration frames (extrapolated)
+ test3.tiff      27 1478.9 1804.3    None  123.5      107.6       2.2      0.000 side uncertain; beyond the calibration frames (extrapolated)
+ test4.tiff       4  934.9  230.6    None   55.0       39.3       2.0      0.004                                               side uncertain
+ test4.tiff       6  509.8  369.7    None   53.5       37.8       1.0      0.003                                               side uncertain
+ test4.tiff       7 1168.7  383.1    None   60.3       44.5       1.0      0.004                                               side uncertain
+ test4.tiff      10 1888.7  502.3    None   62.7       46.9       0.6      0.003                                               side uncertain
+ test4.tiff      11  622.5  592.9    None   59.6       43.8       0.7      0.004                                               side uncertain
+ test4.tiff      12 1650.6  649.3    None   61.0       45.2       0.5      0.004                                               side uncertain
+ test4.tiff      13  821.5  674.1    None   62.2       46.4       1.0      0.004                                               side uncertain
+ test4.tiff      14  625.8  704.6    None   58.6       42.8       0.4      0.004                                               side uncertain
+ test4.tiff      15  278.4  719.5    None   53.3       37.5       1.0      0.006                                               side uncertain
+ test4.tiff      16 2205.4  752.0    None   61.3       45.5       1.4      0.010                                               side uncertain
+ test4.tiff      19 1070.7  915.6    None   61.2       45.4       0.9      0.005                                               side uncertain
+ test4.tiff      20 1977.6 1043.6    None   61.9       46.1       0.8      0.005                                               side uncertain
+ test4.tiff      21  948.1 1179.7    None   61.3       45.5       1.0      0.008                                               side uncertain
+ test4.tiff      22  676.3 1269.4    None   60.2       44.4       0.8      0.005                                               side uncertain
+ test4.tiff      23 1230.1 1326.7    None   60.2       44.4       0.6      0.006                                               side uncertain
+ test4.tiff      24 1898.1 1402.1    None   62.5       46.7       0.9      0.006                                               side uncertain
+ test4.tiff      25 1585.9 1475.7    None   63.2       47.4       1.4      0.007                                               side uncertain
+ test4.tiff      26  928.4 1494.9    None   59.4       43.6       0.8      0.006                                               side uncertain
+ test4.tiff      27 2043.1 1551.7    None   60.3       44.5       0.9      0.007                                               side uncertain
+ test4.tiff      28 1232.0 1772.8    None   56.3       40.5       0.9      0.009                                               side uncertain
+ test4.tiff      29 1479.0 1803.6    None   59.3       43.5       0.4      0.006                                               side uncertain
+ test5.tiff       4  935.0  231.3    None   96.0       80.1       0.9      0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test5.tiff       6  509.9  370.2    None   93.1       77.2       0.7      0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test5.tiff       7 1168.5  383.4    None   98.8       82.9       1.1      0.002 side uncertain; beyond the calibration frames (extrapolated)
+ test5.tiff       8 1888.6  502.4    None   99.3       83.4       1.6      0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test5.tiff       9  622.5  593.1    None   98.1       82.2       1.6      0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test5.tiff      10 1650.6  649.6    None -102.4       99.7       0.3     -0.000 side uncertain; beyond the calibration frames (extrapolated)
+ test5.tiff      11  821.5  674.7    None   99.0       83.1       1.5      0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test5.tiff      12  626.1  704.8    None   98.7       82.7       1.4      0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test5.tiff      13  278.7  719.7    None   92.3       76.4       0.6      0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test5.tiff      14 2205.2  752.2    None   99.6       83.7       1.1      0.004 side uncertain; beyond the calibration frames (extrapolated)
+ test5.tiff      17 1070.7  915.9    None  101.1       85.2       1.3      0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test5.tiff      18 1977.5 1044.2    None  100.4       84.5       1.1      0.002 side uncertain; beyond the calibration frames (extrapolated)
+ test5.tiff      19  948.2 1179.9    None   98.9       83.0       1.0      0.003 side uncertain; beyond the calibration frames (extrapolated)
+ test5.tiff      20  676.4 1269.5    None   99.2       83.2       1.6      0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test5.tiff      21 1229.9 1326.8    None   99.9       84.0       1.4      0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test5.tiff      22 1898.2 1402.7    None  103.5       87.6       1.2      0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test5.tiff      23 1585.7 1475.7    None  102.9       86.9       1.4      0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test5.tiff      24  928.5 1494.6    None   99.5       83.5       1.2      0.002 side uncertain; beyond the calibration frames (extrapolated)
+ test5.tiff      25 2043.0 1552.2    None   99.8       83.9       1.0      0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test5.tiff      26 1231.9 1773.2    None   96.2       80.3       1.0      0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test5.tiff      27 1479.0 1804.1    None   98.5       82.6       1.2      0.001 side uncertain; beyond the calibration frames (extrapolated)
+ test6.tiff       4  934.4  229.6    None  -36.8       36.9       2.3     -0.007                                               side uncertain
+ test6.tiff       6  509.0  369.1    None  -36.6       36.7       1.0     -0.006                                               side uncertain
+ test6.tiff       7 1168.9  382.7    None  -30.8       31.2       2.0     -0.008                                               side uncertain
+ test6.tiff      10 1888.7  501.9    None  -34.9       35.1       0.2     -0.009                                               side uncertain
+ test6.tiff      11  622.4  593.0    None  -36.4       36.6       0.6     -0.008                                               side uncertain
+ test6.tiff      12 1650.5  648.9    None  -33.7       34.0       1.0     -0.009                                               side uncertain
+ test6.tiff      13  821.0  673.2    None  -34.7       35.0       0.4     -0.008                                               side uncertain
+ test6.tiff      14  625.6  705.3    None  -34.4       34.7       1.6     -0.009                                               side uncertain
+ test6.tiff      15  277.8  718.9    None  -33.7       33.9       1.8     -0.007                                               side uncertain
+ test6.tiff      16 2203.0  759.9    None  -43.8       43.6       1.6     -0.014                                                             
+ test6.tiff      19 1070.1  915.2    None  -32.1       32.4       1.5     -0.009                                               side uncertain
+ test6.tiff      20 1977.8 1043.7    None  -40.1       40.0       0.7     -0.007                                               side uncertain
+ test6.tiff      21  946.4 1180.7    None  -27.7       28.2       4.3     -0.018                                                             
+ test6.tiff      23  675.7 1269.2    None  -38.7       38.8       0.6     -0.008                                               side uncertain
+ test6.tiff      25 1230.0 1327.2    None  -36.6       36.7       1.0     -0.010                                               side uncertain
+ test6.tiff      26 1898.4 1403.9    None  -37.4       37.5       0.8     -0.011                                                             
+ test6.tiff      27 1585.2 1476.0    None  -37.0       37.1       1.0     -0.011                                                             
+ test6.tiff      28  928.3 1495.4    None  -36.1       36.3       1.1     -0.011                                                             
+ test6.tiff      29 2043.3 1551.1    None  -39.5       39.5       1.1     -0.010                                               side uncertain
+ test6.tiff      30 1231.5 1772.2    None  -36.3       36.5       1.5     -0.008                                               side uncertain
+ test6.tiff      31 1478.0 1803.2    None  -37.7       37.7       0.8     -0.008                                               side uncertain
+ test7.tiff       4  934.7  229.3    None    0.0        2.2       2.0      0.000                                   side uncertain; near focus
+ test7.tiff       6  509.5  368.7    None    0.0        2.0       1.6      0.000                                   side uncertain; near focus
+ test7.tiff       7 1168.7  382.1    None    0.0        2.2       1.4      0.000                                   side uncertain; near focus
+ test7.tiff      10 1888.9  501.5    None   18.2        4.9       0.2      0.003                                               side uncertain
+ test7.tiff      11  622.3  591.0    None    0.0        2.3       1.5      0.000                                   side uncertain; near focus
+ test7.tiff      12 1651.2  648.0    None    0.0        2.5       1.2      0.000                                   side uncertain; near focus
+ test7.tiff      13  821.4  672.3    None    0.0        2.9       1.1      0.000                                   side uncertain; near focus
+ test7.tiff      14  625.4  703.8    None    0.0        1.1       2.0      0.000                                   side uncertain; near focus
+ test7.tiff      15  278.1  718.5    None    0.0        1.5       1.7      0.000                                   side uncertain; near focus
+ test7.tiff      16 2205.5  751.0    None   -3.3        4.9       1.6     -0.001                                   side uncertain; near focus
+ test7.tiff      19 1070.5  914.7    None    0.0        2.0       1.5      0.000                                   side uncertain; near focus
+ test7.tiff      20 1977.8 1042.9    None   -2.9        4.7       1.0     -0.001                                   side uncertain; near focus
+ test7.tiff      21  946.9 1177.1    None    0.0        3.2       1.4      0.000                                   side uncertain; near focus
+ test7.tiff      23  676.1 1268.7    None    0.0        3.3       0.9      0.000                                   side uncertain; near focus
+ test7.tiff      25 1230.2 1326.1    None   13.2        4.6       0.7      0.001                                               side uncertain
+ test7.tiff      26 1898.1 1401.6    None   -4.4        5.2       0.9     -0.001                                   side uncertain; near focus
+ test7.tiff      27 1586.8 1475.0    None   -2.1        4.4       1.1     -0.000                                   side uncertain; near focus
+ test7.tiff      28  928.2 1494.5    None   12.2        4.5       0.7      0.006                                               side uncertain
+ test7.tiff      29 2043.4 1550.8    None   18.2        4.9       0.4      0.001                                               side uncertain
+ test7.tiff      30 1232.0 1771.9    None    0.0        3.5       0.9      0.000                                   side uncertain; near focus
+ test7.tiff      31 1479.0 1802.7    None    4.7        4.0       0.6      0.001                                   side uncertain; near focus
+ test8.tiff       4  934.8  229.9    None    0.0        2.4       1.8      0.000                                   side uncertain; near focus
+ test8.tiff       6  509.6  369.0    None    0.0        2.0       1.4      0.000                                   side uncertain; near focus
+ test8.tiff       7 1168.9  382.5    None    0.0        3.5       0.8      0.000                                   side uncertain; near focus
+ test8.tiff      10 1888.9  501.9    None   21.4        5.9       0.2      0.002                                               side uncertain
+ test8.tiff      11  622.5  591.6    None    0.0        2.8       1.2      0.000                                   side uncertain; near focus
+ test8.tiff      12 1650.8  648.7    None    0.4        3.8       0.7      0.000                                   side uncertain; near focus
+ test8.tiff      13  821.5  673.2    None    0.0        3.3       0.8      0.000                                   side uncertain; near focus
+ test8.tiff      14  625.6  704.2    None    0.0        1.6       1.8      0.000                                   side uncertain; near focus
+ test8.tiff      15  278.2  718.9    None    0.0        1.1       1.7      0.000                                   side uncertain; near focus
+ test8.tiff      16 2205.7  751.5    None   20.6        5.4       0.7      0.002                                               side uncertain
+ test8.tiff      19 1070.7  915.1    None    0.0        3.0       1.0      0.000                                   side uncertain; near focus
+ test8.tiff      20 1977.8 1043.3    None   22.2        6.4       0.3      0.001                                               side uncertain
+ test8.tiff      21  947.0 1177.8    None    4.8        4.0       0.9      0.002                                   side uncertain; near focus
+ test8.tiff      23  676.2 1269.0    None    0.0        3.7       0.6      0.000                                   side uncertain; near focus
+ test8.tiff      25 1230.3 1326.4    None   -4.0        5.1       0.8     -0.000                                   side uncertain; near focus
+ test8.tiff      26 1898.2 1401.9    None   22.4        6.6       0.5      0.001                                               side uncertain
+ test8.tiff      27 1586.3 1475.5    None   21.7        6.1       0.2      0.001                                               side uncertain
+ test8.tiff      28  928.3 1494.8    None   19.6        5.0       0.4      0.004                                               side uncertain
+ test8.tiff      29 2043.3 1551.3    None   18.6        4.9       0.3      0.001                                               side uncertain
+ test8.tiff      30 1232.0 1772.3    None    3.9        4.0       0.5      0.001                                   side uncertain; near focus
+ test8.tiff      31 1478.9 1803.1    None    7.4        4.2       0.4      0.002                                   side uncertain; near focus
+ test9.tiff       4  934.5  229.7    None  -14.4       13.3       2.5     -0.003                                               side uncertain
+ test9.tiff       6  509.1  369.3    None  -15.1       14.2       1.9     -0.005                                               side uncertain
+ test9.tiff       7 1168.8  382.6    None  -10.8        8.4       1.5     -0.005                                               side uncertain
+ test9.tiff      10 1888.7  501.8    None  -13.4       11.8       1.2     -0.007                                               side uncertain
+ test9.tiff      11  622.5  593.0    None  -13.2       11.5       1.9     -0.005                                               side uncertain
+ test9.tiff      12 1650.6  648.8    None  -12.0        9.9       1.6     -0.005                                               side uncertain
+ test9.tiff      13  821.1  673.1    None  -10.9        8.4       0.9     -0.004                                               side uncertain
+ test9.tiff      14  625.8  705.3    None  -11.7        9.6       2.8     -0.004                                               side uncertain
+ test9.tiff      15  277.9  718.8    None  -12.0       10.0       2.4     -0.005                                               side uncertain
+ test9.tiff      16 2203.4  755.7    None  -21.3       22.1       2.5     -0.011                                                             
+ test9.tiff      19 1070.1  915.3    None  -10.4        7.8       1.4     -0.005                                               side uncertain
+ test9.tiff      20 1977.8 1043.6    None  -17.5       17.4       1.2     -0.007                                               side uncertain
+ test9.tiff      21  946.3 1180.4    None  -10.6        8.0       1.3     -0.019                                                             
+ test9.tiff      23  675.8 1269.1    None  -13.4       11.9       1.3     -0.006                                               side uncertain
+ test9.tiff      25 1230.1 1327.1    None  -14.6       13.5       2.2     -0.008                                               side uncertain
+ test9.tiff      26 1898.4 1403.3    None  -15.4       14.6       1.8     -0.008                                               side uncertain
+ test9.tiff      27 1585.6 1475.9    None  -14.8       13.8       1.6     -0.008                                               side uncertain
+ test9.tiff      28  928.3 1495.3    None  -14.8       13.8       2.0     -0.009                                               side uncertain
+ test9.tiff      29 2043.2 1551.3    None  -18.0       18.2       1.5     -0.007                                               side uncertain
+ test9.tiff      30 1231.6 1772.4    None  -14.5       13.3       2.0     -0.007                                               side uncertain
+ test9.tiff      31 1478.3 1803.2    None  -15.8       15.2       0.8     -0.008                                               side uncertain
+
+Calibration 45um2_plus (45 µm, 21 spheres, 2026-11-11T12:20:12): side from each sphere's calibration frames; z relative to that session's zero.
+
+Per-frame median:
+             spheres      z  z_spread
+file                                 
+test1.tiff        21   46.5       2.1
+test10.tiff       21 -140.1      60.0
+test11.tiff       21 -193.0       4.6
+test12.tiff       21  153.6     163.9
+test2.tiff        21  -92.9      40.2
+test3.tiff        21  124.6      76.7
+test4.tiff        21   60.3       2.9
+test5.tiff        21   99.0      44.0
+test6.tiff        21  -36.4       3.4
+test7.tiff        21    0.0       6.8
+test8.tiff        21    0.4      10.0
+test9.tiff        21  -14.4       2.7
+wrote results/blind_test_45um2.csv

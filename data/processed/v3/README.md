@@ -7,7 +7,7 @@ each sphere re-centered per frame. Target is `z_rel` = z_stage - focus_offset.
 ## What changed from v2
 - Added S8G and S8H, the bottom-right pair that v2 left out. They are close (218-226 px between centers)
   but not touching, and stayed in place through the sweep.
-- Fixed focus offsets for close pairs. `tools/qc.py` let a sphere's centroid slide onto its neighbour, so
+- Fixed focus offsets for close pairs. `research/tools/qc.py` let a sphere's centroid slide onto its neighbour, so
   both spheres of a pair reported one focus curve. That gave S8G/S8H +8.2 instead of +3.3/+3.5. S8B/S8C
   move from +4.9 to +5.4/+4.2. Every other offset is unchanged, and all crops carried over from v2 are
   byte-identical.
@@ -36,6 +36,6 @@ The neighbour is inside the 384 px crop for S8G/S8H but mostly outside the centr
 `features.refine_center` (baseline only) can be pulled toward it.
 
 ## Rebuilding
-`tools/qc.py <root> qc.json [session ...]`, then `tools/build_dataset.py <root> qc.json <out> [session ...]`.
+`research/tools/qc.py <root> qc.json [session ...]`, then `research/tools/build_dataset.py <root> qc.json <out> [session ...]`.
 KEEP/ZMAX/SKIP_ODD5 in build_dataset.py hold the per-sphere choices above. The zip's folder is `Sphere 8`;
 extract it as `Sphere_8`. v1 spheres are copied from v1 rather than rebuilt.
