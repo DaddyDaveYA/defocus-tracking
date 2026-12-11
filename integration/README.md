@@ -1,34 +1,26 @@
-# Integration with the 2D tracker (MicroRoboScopeFinal)
+# Integration with the 2D tracker (MicroRoboScope)
 
-Status: **tested in the lab, published on a fork** (2026-12-11). The tracker changes live on branch `z-tracking`
-of [DaddyDaveYA/MicroRoboScope](https://github.com/DaddyDaveYA/MicroRoboScope/tree/z-tracking), a fork
-of the lab's [MaxSokolich/MicroRoboScope](https://github.com/MaxSokolich/MicroRoboScope) (based on its
-commit 49ec9ff; its `main` is untouched). To get it:
-```
-git clone -b z-tracking https://github.com/DaddyDaveYA/MicroRoboScope.git external/MRSF
-```
-next to this repo (`run_tracker.py` looks for `../external/MRSF`, or set `MRSF=<path>`). Merging into the lab's
-`main` would be a pull request to the original repo, for its maintainer to decide.
+**To use z in the tracker, you only need the tracker:** branch `z-tracking` of
+[DaddyDaveYA/MicroRoboScope](https://github.com/DaddyDaveYA/MicroRoboScope/tree/z-tracking), a fork of the lab's
+[MaxSokolich/MicroRoboScope](https://github.com/MaxSokolich/MicroRoboScope) (based on its commit 49ec9ff; its
+`main` is untouched). That branch carries its own copy of `defocus_z`, the launcher (`ztracking/start_tracker.bat`,
+`ztracking/run_tracker.py`), the Windows requirements and the docs (`ztracking/docs/SETUP.md`, `USER_GUIDE.md`).
+Start at its [ztracking/README.md](https://github.com/DaddyDaveYA/MicroRoboScope/blob/z-tracking/ztracking/README.md).
+Merging into the lab's `main` would be a pull request to the original repo, for its maintainer to decide.
+
+This folder keeps the development record: the tests below and what was measured.
+
+**Keep the two copies of `defocus_z` the same.** A change to `defocus_z/` here should be copied to
+`ztracking/defocus_z/` on the tracker branch (and the other way round); check with
+`diff -r -x __pycache__ defocus_z ../external/MRSF/ztracking/defocus_z`.
 
 ## Setup on this laptop (Windows, RTX 3050 Ti)
-The tracker gets its own environment, `Lab/.venv-tracker` (Python 3.12), outside both repos:
-```
-py -3.12 -m venv .venv-tracker
-.venv-tracker/Scripts/python -m pip install -r <tracker requirements.txt, PyQt5-Qt5 unpinned> stable_baselines3 pyqtgraph "torch==2.14.1+cu126" --extra-index-url https://download.pytorch.org/whl/cu126
-.venv-tracker/Scripts/python -m pip install -e defocus-tracking --no-deps
-```
-- The tracker's `requirements.txt` was frozen on a Mac: `PyQt5-Qt5==5.15.17` has no Windows build (use 5.15.2),
-  and it misses `stable_baselines3` (imported at startup, pulls in torch anyway), so torch is not a new dependency.
-- Camera: EasyPySpin needs FLIR's PySpin (`spinnaker_python` wheel from Teledyne FLIR, matching the installed
-  Spinnaker SDK and Python 3.12); installed here (spinnaker_python 4.4.0.246). Without it the tracker falls back
-  to `cv2.VideoCapture(0)` (the webcam), and video files work.
-- Run on this laptop: double-click `Lab/Start tracker.bat` (desktop shortcut "Start tracker"), or
-  `.venv-tracker/Scripts/python defocus-tracking/integration/run_tracker.py` (from `Lab`; `--check` = setup check). It works around the lab-PC-only paths and sets the camera to BGR8 at startup,
-  without editing the tracker. It also turns on Qt high-DPI scaling, shrunk to fit the screen: the tracker's
-  layout is fixed pixels for ~1920x1080 at 100%, and on this laptop (3456x2160 at 250%) Qt 5 otherwise scales
-  only the fonts, so every label and button was clipped. Override with `QT_SCALE_FACTOR=<x>`. On the lab PC: see [LAB_PC_SETUP.md](LAB_PC_SETUP.md) (own venv, `start_tracker_lab_pc.bat`).
+The tracker checkout is `../external/MRSF` (branch `z-tracking`) with its own environment, `Lab/.venv-tracker`
+(Python 3.12, packages from `ztracking/requirements.txt`, spinnaker_python 4.4.0.246). Start it with
+`Lab/Start tracker.bat` (desktop shortcut "Start tracker"), which runs `external/MRSF/ztracking/run_tracker.py`.
+The tracker imports its bundled `defocus_z`; this repo is no longer `pip install`ed into it (removed 2026-12-11).
 
-## What changed in the tracker (4 files, +253/-4 lines, all additive)
+## What changed in the tracker (all additive; the branch's ztracking/README.md has the current list)
 - `classes/Tracking/robot_class.py`: `Robot.uid` (stable id; robots are deleted from `robot_list` by index),
   `z_list`, `z_frame_list`, `add_z`, "Z"/"Z Frame" in `as_dict`. `blur_list` unchanged.
 - `classes/Tracking/tracker_class.py` (`VideoThread`): after `track_robot()`, `submit_z(frame)` hands the raw frame
@@ -49,8 +41,8 @@ py -3.12 -m venv .venv-tracker
   sheets get "Z (focus units)" and "Z Frame" columns before Path X/Y (empty cell when no z). Clear tracking
   and closing the window clean up the worker.
 
-The z code itself is `defocus_z` (`ZEstimator.estimate_at` + `ZWorker` in `defocus_z/worker.py`), installed into
-the tracker's Python with `pip install -e`, so the tracker has no copy of it.
+The z code itself is `defocus_z` (`ZEstimator.estimate_at` + `ZWorker` in `defocus_z/worker.py`). Until 2026-12-11 it was installed into
+the tracker's Python with `pip install -e`; since then the branch ships a copy in `ztracking/defocus_z/`.
 
 ## Tests
 - `simulate_tracker.py`: stand-in tracker loop at 20 fps (no GUI). 5 robots, two-sided: 1.6 ms per frame for

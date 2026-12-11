@@ -1,7 +1,7 @@
 # Lab protocols
 
 Dated checklists written for specific lab sessions, kept as a record of what was done and why.
-For using the tool, read [../USER_GUIDE.md](../USER_GUIDE.md) instead; it has the current procedure.
+For using the tool, read the [user guide](https://github.com/DaddyDaveYA/MicroRoboScope/blob/z-tracking/ztracking/docs/USER_GUIDE.md) instead; it has the current procedure. These checklists are a dated record: paths in them (e.g. `integration/run_tracker.py`) may have moved.
 
 | | |
 |---|---|

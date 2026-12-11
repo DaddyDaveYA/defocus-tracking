@@ -15,14 +15,21 @@ Developing on ~100 µm spheres first, then scaling down to smaller bots.
   `side.py` (above/below from a sphere's own calibration frames), `calibration.py` (calibrate / load),
   `estimator.py` (`ZEstimator`: `estimate_frame`, `estimate_at(frame, positions, ids)` for the 2D tracker,
   `predict_crops`), `tracking.py` (nearest-neighbour tracks for live.py), `worker.py` (`ZWorker`: non-blocking
-  background z thread for the 2D tracker). `pyproject.toml` makes it `pip install -e`-able (the tracker's venv uses that).
+  background z thread for the 2D tracker). `pyproject.toml` makes it `pip install -e`-able. **A copy ships in the
+  tracker branch as `../external/MRSF/ztracking/defocus_z/`: keep the two identical** (copy changes across, check with
+  `diff -r -x __pycache__`).
 - `calibrate.py`, `predict.py`, `live.py` — thin CLIs over defocus_z (calibrated mode only).
 - `models/calib/<name>/` — saved calibrations (calib.json + cnn_s*.pt). `models/legacy_100um/` — the old fixed
   100 µm models (v3; `v1/` = v1), used only by research.
-- `integration/` — 2D tracker integration: README.md (setup, what changed in the tracker, lab checks),
-  `simulate_tracker.py` (20 fps stand-in, no GUI), `test_tracker_z.py` (the real tracker GUI headless on the
-  blind-test stills, scores the Excel Z column). Tracker side lives in `../external/MRSF` on local branch
-  `z-tracking`, pushed to the fork github.com/DaddyDaveYA/MicroRoboScope (2026-12-11), run with `../.venv-tracker` (Python 3.12 + CUDA torch + `pip install -e` of this repo).
+- `integration/` — development record of the tracker integration: README.md (what changed, measurements, lab
+  checks), `simulate_tracker.py` (20 fps stand-in, no GUI), `test_tracker_z.py` (the real tracker GUI headless on the
+  blind-test stills, scores the Excel Z column).
+- **Tracker side** (user decision 2026-12-11: labmates should need only one repo): `../external/MRSF`, branch
+  `z-tracking`, on the fork github.com/DaddyDaveYA/MicroRoboScope. It is self-contained: `ztracking/` holds
+  `defocus_z/` (copy), `run_tracker.py` + `start_tracker.bat` (launcher), `requirements.txt`, README and
+  docs/ (SETUP, USER_GUIDE, FINDINGS). `classes/gui_functions.py` puts `ztracking/` on sys.path and on the
+  Calibrate z subprocess's PYTHONPATH, so nothing is pip-installed. Laptop: `../.venv-tracker` (Python 3.12),
+  started via `../Start tracker.bat`; this repo is no longer pip-installed there.
   In the tracker the user types the sphere size (µm box, no default; user's decision 2026-12-11, never auto-measure)
   and presses Calibrate z, which runs `python -m defocus_z.calibration` in its own process and loads the result.
 - `docs/lab_protocols/` — lab checklists.
@@ -139,7 +146,7 @@ Research (from research/): `../.venv/Scripts/python -u -m experiments.calib_sess
   1130_plus / 1130_minus, two-sided. Only 5 calibration spheres (crowded field, many clumps; marked in
   results/calib_1130_spheres.png); in two-sided mode only those get a side, others show as plus. Near focus the
   model can't tell 0 from 10 (raw 5 vs 6). Lab notes: start the tracker on the laptop only via
-  `integration/run_tracker.py` (plain `main.py` fails: PyQt imported before torch -> c10.dll WinError 1114, and the
+  the launcher, now `ztracking/run_tracker.py` on the tracker branch (plain `main.py` fails: PyQt imported before torch -> c10.dll WinError 1114, and the
   lab-PC model path); the GUI's exposure box does nothing (set exposure in SpinView, then close it); let the dish
   settle (coils off, covered) before shooting, sinking/drifting spheres showed as dark halos.
 

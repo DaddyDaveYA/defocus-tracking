@@ -19,9 +19,14 @@ Above vs below focus is decided per sphere by comparing it with its own calibrat
 Calibrating per session is what makes it work across lighting settings and sphere sizes.
 
 ## Use it in the 2D tracker (the normal way)
-Step-by-step for lab users: **[docs/USER_GUIDE.md](docs/USER_GUIDE.md)**. In short: set exposure, find focus,
+**Lab members: you don't need this repo.** Get the tracker's `z-tracking` branch,
+[DaddyDaveYA/MicroRoboScope](https://github.com/DaddyDaveYA/MicroRoboScope/tree/z-tracking): it has everything (its own copy of the z code, a double-click launcher,
+setup and user guides). Start at its [ztracking/README.md](https://github.com/DaddyDaveYA/MicroRoboScope/blob/z-tracking/ztracking/README.md). In short: set exposure, find focus,
 press **Save z frame** at each knob position, type the **sphere size**, press **Calibrate z**, click robots.
-z appears live in the tracker and in its Excel output. Install / tracker changes: [integration/README.md](integration/README.md).
+z appears live in the tracker and in its Excel output.
+
+This repo is the research behind it: experiments, datasets, results, and command-line tools for running z on
+folders of images or a live camera folder without the tracker.
 
 ## Use it on its own (command line)
 Setup (Windows, Python 3.12; CPU-only works but calibration is much slower):
@@ -63,8 +68,8 @@ zs = est.estimate_at(frame, [(x1, y1), (x2, y2)], ids=[1, 2])   # one dict per r
 |---|---|
 | `defocus_z/` | **the tool** (needs only torch, numpy, scipy, pandas, opencv). `imaging` frames → spheres → crops, `simulate` blur model, `cnn` network, `zmap` output correction, `side` above/below, `calibration`, `estimator` (`ZEstimator`), `worker` (background z thread for the tracker), `tracking` (for live.py) |
 | `calibrate.py`, `predict.py`, `live.py` | command-line front ends |
-| `integration/` | the 2D tracker integration: install, what changed in the tracker, launcher, tests |
-| `docs/` | [USER_GUIDE.md](docs/USER_GUIDE.md) (lab users), [FINDINGS.md](docs/FINDINGS.md) (what we learned), `lab_protocols/` (dated session checklists) |
+| `integration/` | development record of the tracker integration: tests and measurements (the integration itself lives on the tracker branch) |
+| `docs/` | [FINDINGS.md](docs/FINDINGS.md) (what we learned), `lab_protocols/` (dated session checklists). The user guide is on the [tracker branch](https://github.com/DaddyDaveYA/MicroRoboScope/blob/z-tracking/ztracking/docs/USER_GUIDE.md) |
 | `research/` | the experiments behind the findings, dataset tools, literature notes ([research/README.md](research/README.md)) |
 | `data/processed/` | the 100 µm training/evaluation datasets v1-v3 (384 px crops + labels; each has a README) |
 | `data/raw/` | raw sweeps, **not in git** (~900 MB), see [data/raw/README.md](data/raw/README.md) |
