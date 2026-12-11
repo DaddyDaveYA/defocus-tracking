@@ -1,11 +1,11 @@
 # Integration with the 2D tracker (MicroRoboScopeFinal)
 
 Status: **tested in the lab, published on a fork** (2026-12-11). The tracker changes live on branch `z-tracking`
-of [DaddyDaveYA/MicroRoboScopeFinal](https://github.com/DaddyDaveYA/MicroRoboScopeFinal/tree/z-tracking), a fork
-of the lab's [MaxSokolich/MicroRoboScopeFinal](https://github.com/MaxSokolich/MicroRoboScopeFinal) (based on its
+of [DaddyDaveYA/MicroRoboScope](https://github.com/DaddyDaveYA/MicroRoboScope/tree/z-tracking), a fork
+of the lab's [MaxSokolich/MicroRoboScope](https://github.com/MaxSokolich/MicroRoboScope) (based on its
 commit 49ec9ff; its `main` is untouched). To get it:
 ```
-git clone -b z-tracking https://github.com/DaddyDaveYA/MicroRoboScopeFinal.git external/MRSF
+git clone -b z-tracking https://github.com/DaddyDaveYA/MicroRoboScope.git external/MRSF
 ```
 next to this repo (`run_tracker.py` looks for `../external/MRSF`, or set `MRSF=<path>`). Merging into the lab's
 `main` would be a pull request to the original repo, for its maintainer to decide.

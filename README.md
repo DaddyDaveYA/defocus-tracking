@@ -4,7 +4,7 @@ Find how far a microsphere or microrobot is **above or below the focal plane (z)
 a single brightfield image. No z-stage scanning, no special optics: one camera frame in, one z per sphere out.
 
 Built in the Das lab (University of Delaware) as an independent study, to add a z axis to the lab's 2D
-microrobot tracker ([MicroRoboScopeFinal](https://github.com/MaxSokolich/MicroRoboScopeFinal)).
+microrobot tracker ([MicroRoboScope](https://github.com/MaxSokolich/MicroRoboScope), checked out as "MicroRoboScopeFinal").
 
 **How well it works:** after a few-minute calibration at the start of a session, a blind test on 45 µm spheres
 came out at **3.3 z units mean error per frame, with the above/below side right on every frame** (12 frames

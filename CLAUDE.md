@@ -22,7 +22,7 @@ Developing on ~100 µm spheres first, then scaling down to smaller bots.
 - `integration/` — 2D tracker integration: README.md (setup, what changed in the tracker, lab checks),
   `simulate_tracker.py` (20 fps stand-in, no GUI), `test_tracker_z.py` (the real tracker GUI headless on the
   blind-test stills, scores the Excel Z column). Tracker side lives in `../external/MRSF` on local branch
-  `z-tracking`, pushed to the fork github.com/DaddyDaveYA/MicroRoboScopeFinal (2026-12-11), run with `../.venv-tracker` (Python 3.12 + CUDA torch + `pip install -e` of this repo).
+  `z-tracking`, pushed to the fork github.com/DaddyDaveYA/MicroRoboScope (2026-12-11), run with `../.venv-tracker` (Python 3.12 + CUDA torch + `pip install -e` of this repo).
   In the tracker the user types the sphere size (µm box, no default; user's decision 2026-12-11, never auto-measure)
   and presses Calibrate z, which runs `python -m defocus_z.calibration` in its own process and loads the result.
 - `docs/lab_protocols/` — lab checklists.
@@ -151,6 +151,6 @@ Research (from research/): `../.venv/Scripts/python -u -m experiments.calib_sess
 - Compare models on identical splits.
 
 ## Working style
-No git commits until the user has tested things. Never push to the tracker's upstream repo (other people's work); tracker changes go to the fork DaddyDaveYA/MicroRoboScopeFinal. This repo is public on github.com/DaddyDaveYA/defocus-tracking; commit with the GitHub noreply email, never the personal one.
+No git commits until the user has tested things. Never push to the tracker's upstream repo (other people's work); tracker changes go to the fork DaddyDaveYA/MicroRoboScope. This repo is public on github.com/DaddyDaveYA/defocus-tracking; commit with the GitHub noreply email, never the personal one.
 
 Direct and casual. When something breaks, diagnose it and explain it before fixing. Ask before big restructuring.
